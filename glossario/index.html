@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="en">
+<html lang="pt">
 
 <head>
     <script>
@@ -16,9 +16,11 @@
     
 
 
-<title>Glossário</title>
+<title>Glossário · Documentação terranode</title>
 
 
+
+<meta name="description" content="Definições curtas dos termos da documentação do terranode, com o nome usado pela API e pela linha de comando quando o produto o mostra.">
 
 
 
@@ -31,9 +33,11 @@
 
 <!-- Open Graph (Facebook, LinkedIn) -->
 
-<meta property="og:title" content="Glossário">
+<meta property="og:title" content="Glossário · Documentação terranode">
 
 
+
+<meta property="og:description" content="Definições curtas dos termos da documentação do terranode, com o nome usado pela API e pela linha de comando quando o produto o mostra.">
 
 
 
@@ -46,9 +50,11 @@
 
 <!-- Twitter Card -->
 
-<meta name="twitter:title" content="Glossário">
+<meta name="twitter:title" content="Glossário · Documentação terranode">
 
 
+
+<meta name="twitter:description" content="Definições curtas dos termos da documentação do terranode, com o nome usado pela API e pela linha de comando quando o produto o mostra.">
 
 
 
@@ -128,7 +134,7 @@
             </svg>
         </div>
 
-        <span class="sr-only">Toggle Menu</span>
+        <span class="sr-only">Abrir/fechar menu</span>
     </div>
     <span class="flex h-8 items-center text-lg leading-none font-medium">Menu</span>
 </button>
@@ -160,8 +166,8 @@
                     <div class="hidden w-full flex-1 md:flex md:w-auto md:flex-none">
     <button onclick="onSearchBarClick(event)" data-slot="dialog-trigger" data-variant="outline" data-size="default"
     class="search secondary" type="button" aria-haspopup="dialog" aria-controls="search-dialog" data-state="closed">
-    <span class="hidden lg:inline-flex">Search documentation...</span>
-    <span class="inline-flex lg:hidden">Search...</span>
+    <span class="hidden lg:inline-flex">Pesquisar na documentação...</span>
+    <span class="inline-flex lg:hidden">Pesquisar...</span>
 </button>
 </div>
 <dialog id="search-dialog" onclick="onSearchDialogClick(event)"
@@ -177,7 +183,7 @@
 </svg>
                 <input data-slot="command-input"
                     class="placeholder:text-muted-foreground flex h-10 w-full rounded-md bg-transparent py-3 text-sm outline-hidden disabled:cursor-not-allowed disabled:opacity-50"
-                    placeholder="Search documentation..." cmdk-input="" autocomplete="off" autocorrect="off"
+                    placeholder="Pesquisar na documentação..." cmdk-input="" autocomplete="off" autocorrect="off"
                     spellcheck="false" aria-label="Search documentation" type="search" value=""
                     oninput="onInputHandler(event)">
             </div>
@@ -201,7 +207,7 @@
                 <div data-orientation="vertical" role="none" data-slot="separator"
     class="bg-border shrink-0 data-[orientation=horizontal]:h-px data-[orientation=horizontal]:w-full data-[orientation=vertical]:h-full data-[orientation=vertical]:w-px">
 </div>
-                <button class="ghost icon" title="Toggle layout" onclick="toggleLayout(event)">
+                <button class="ghost icon" title="Alternar layout" onclick="toggleLayout(event)">
     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
     stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
     class="lucide lucide-gallery-horizontal">
@@ -213,7 +219,7 @@
                 <div data-orientation="vertical" role="none" data-slot="separator"
     class="bg-border shrink-0 data-[orientation=horizontal]:h-px data-[orientation=horizontal]:w-full data-[orientation=vertical]:h-full data-[orientation=vertical]:w-px">
 </div>
-                <button class="ghost icon" onclick="onThemeSwitch(event)" title="Toggle theme">
+                <button class="ghost icon" onclick="onThemeSwitch(event)" title="Alternar tema">
     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
     stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
     class="size-4.5">
@@ -378,6 +384,36 @@
         class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
         
         Sua conta
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../organizacao/configuracoes/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Dados da organização
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../organizacao/assinatura/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Assinatura e faturas
         
         
         
@@ -680,6 +716,21 @@
 </li>
             
             
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../projetos/destino-dos-dados/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Destino dos dados
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
         </ul>
     </div>
 </div>
@@ -869,6 +920,21 @@
 </li>
             
             
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../desenvolvedores/webhooks/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Webhooks
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
         </ul>
     </div>
 </div>
@@ -899,7 +965,7 @@
         <div class="flex items-start gap-2">
           
           
-          <a id="previous-button" class="button secondary icon sm" href="../desenvolvedores/api/">
+          <a id="previous-button" class="button secondary icon sm" href="../desenvolvedores/webhooks/">
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
     stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
     class="tabler-icon tabler-icon-arrow-left">
@@ -907,7 +973,7 @@
     <path d="M5 12l6 6"></path>
     <path d="M5 12l6 -6"></path>
 </svg>
-    <span class="sr-only">Previous</span>
+    <span class="sr-only">Anterior</span>
 </a>
           
           
@@ -985,8 +1051,13 @@ Veja <a href="../projetos/equipe/">Equipe do projeto</a>.</dd>
 <dd>Regra que mostra um campo só quando campos anteriores têm certos
 valores. Um campo oculto não é obrigatório nem recebe resposta.
 Veja <a href="../formularios/">Criar e editar formulários</a>.</dd>
+<dt><strong>Consulta por campo (lookup)</strong></dt>
+<dd>Tipo de campo preenchido pelo app de campo com o valor de uma fonte
+de dados, encontrado pela resposta de outro campo, como o modelo do
+ativo cujo código foi lido.
+Veja <a href="../formularios/tipos-de-campo/">Tipos de campo</a>.</dd>
 <dt><strong>Consulta por localização (locationLookup)</strong></dt>
-<dd>Tipo de campo preenchido pelo próprio terranode a partir da posição da
+<dd>Tipo de campo preenchido pelo app de campo a partir da posição da
 coleta e de uma fonte de dados de polígonos, como o município.
 Veja <a href="../formularios/tipos-de-campo/">Tipos de campo</a>.</dd>
 <dt><strong>Convite (invitation)</strong></dt>
@@ -1054,8 +1125,8 @@ camadas, tabelas ou abas para um catálogo, sempre no sentido de lá para
 cá.
 Veja <a href="../integracoes/">Conectar integrações</a>.</dd>
 <dt><strong>Localização do envio (submitLocation)</strong></dt>
-<dd>Tipo de campo invisível que grava a posição do aparelho no momento do
-envio da coleta.
+<dd>Campo invisível, presente em todo formulário, que grava a posição do
+aparelho no momento do envio da coleta.
 Veja <a href="../formularios/tipos-de-campo/">Tipos de campo</a>.</dd>
 <dt><strong>Lote (batch)</strong></dt>
 <dd>Nome, no servidor, de uma sessão de campo: o conjunto de coletas e
@@ -1118,8 +1189,10 @@ Veja <a href="../desenvolvedores/api/">API e SDK</a>.</dd>
 revisão com que foi feita.
 Veja <a href="../formularios/">Criar e editar formulários</a>.</dd>
 <dt><strong>Revisor (reviewer)</strong></dt>
-<dd>Papel dentro de um projeto. Hoje recebe todos os formulários do projeto;
-não há fluxo de revisão de coletas.
+<dd>Papel dentro de um projeto. Recebe todos os formulários e, quando a
+revisão é exigida, pode decidir coletas de outras pessoas na aba
+<strong>Coletas</strong>, desde que tenha a permissão necessária na organização.
+Ninguém pode revisar a própria coleta.
 Veja <a href="../projetos/equipe/">Equipe do projeto</a>.</dd>
 <dt><strong>Sessão de campo (field session)</strong></dt>
 <dd>Período em que uma pessoa trabalha em um projeto no app, de
@@ -1135,8 +1208,8 @@ Veja <a href="../integracoes/sincronizacao/">Sincronização e agendamento</a>.<
 coleta, como <code>rede-sul</code>. Não muda depois de criado.
 Veja <a href="../desenvolvedores/api/">API e SDK</a>.</dd>
 <dt><strong>tn (CLI)</strong></dt>
-<dd>Linha de comando do terranode. Faz login, gerencia membros, chaves e
-dispositivos, e envia arquivos para catálogos. O mesmo alcance existe em
+<dd>Linha de comando do terranode. Usa uma chave de API da organização,
+gerencia membros, chaves e dispositivos, e envia arquivos para catálogos. O mesmo alcance existe em
 Python na biblioteca <code>terranode-client</code> (SDK).
 Veja <a href="../desenvolvedores/cli/">Linha de comando tn</a>.</dd>
 <dt><strong>Trajeto (track)</strong></dt>
@@ -1152,7 +1225,7 @@ Veja <a href="../projetos/acompanhamento/">Acompanhar o projeto</a>.</dd>
 </article>
                                 <div id="bottom-navigation" class="mx-auto flex h-16 w-full max-w-2xl items-center justify-between gap-2 px-4 md:px-0">
     
-    <a class="button secondary" href="../desenvolvedores/api/">
+    <a class="button secondary" href="../desenvolvedores/webhooks/">
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
     stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
     class="tabler-icon tabler-icon-arrow-left">
@@ -1160,7 +1233,7 @@ Veja <a href="../projetos/acompanhamento/">Acompanhar o projeto</a>.</dd>
     <path d="M5 12l6 6"></path>
     <path d="M5 12l6 -6"></path>
 </svg>
-    <span class="max-[500px]:hidden truncate">API e SDK</span>
+    <span class="max-[500px]:hidden truncate">Webhooks</span>
 </a>
     
     
@@ -1236,6 +1309,18 @@ Veja <a href="../projetos/acompanhamento/">Acompanhar o projeto</a>.</dd>
                         <a class="text-2xl font-medium" href="../organizacao/conta/">
                             
                             Sua conta
+                            
+                        </a>
+                        
+                        <a class="text-2xl font-medium" href="../organizacao/configuracoes/">
+                            
+                            Dados da organização
+                            
+                        </a>
+                        
+                        <a class="text-2xl font-medium" href="../organizacao/assinatura/">
+                            
+                            Assinatura e faturas
                             
                         </a>
                         
@@ -1368,6 +1453,12 @@ Veja <a href="../projetos/acompanhamento/">Acompanhar o projeto</a>.</dd>
                             
                         </a>
                         
+                        <a class="text-2xl font-medium" href="../projetos/destino-dos-dados/">
+                            
+                            Destino dos dados
+                            
+                        </a>
+                        
                     </div>
                     
                 </div>
@@ -1455,6 +1546,12 @@ Veja <a href="../projetos/acompanhamento/">Acompanhar o projeto</a>.</dd>
                             
                         </a>
                         
+                        <a class="text-2xl font-medium" href="../desenvolvedores/webhooks/">
+                            
+                            Webhooks
+                            
+                        </a>
+                        
                     </div>
                     
                 </div>
@@ -1473,7 +1570,7 @@ Veja <a href="../projetos/acompanhamento/">Acompanhar o projeto</a>.</dd>
                                 
                                 <div id="toc" view-transition-name="toc" class="no-scrollbar overflow-y-auto px-8">
     <div class="flex flex-col gap-2 p-4 pt-0 text-sm">
-        <p class="text-muted-foreground bg-background sticky top-0 h-6 text-xs">On This Page</p>
+        <p class="text-muted-foreground bg-background sticky top-0 h-6 text-xs">Nesta página</p>
         
         
         
@@ -1500,7 +1597,7 @@ Veja <a href="../projetos/acompanhamento/">Acompanhar o projeto</a>.</dd>
         <div class="flex h-(--footer-height) items-center justify-between">
             <div class="text-muted-foreground w-full text-center text-xs leading-loose sm:text-sm">
                 
-                <a href="https://github.com/asiffer/mkdocs-shadcn">shadcn theme</a> provided by
+                <a href="https://github.com/asiffer/mkdocs-shadcn">shadcn theme</a> fornecido por
                 <a href="https://github.com/asiffer">@asiffer</a>
             </div>
         </div>

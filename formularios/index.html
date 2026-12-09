@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="en">
+<html lang="pt">
 
 <head>
     <script>
@@ -16,9 +16,11 @@
     
 
 
-<title>Criar e editar formulários</title>
+<title>Criar e editar formulários · Documentação terranode</title>
 
 
+
+<meta name="description" content="Monte o formulário de coleta no terranode: perguntas obrigatórias, validações e perguntas condicionais, editáveis sem invalidar coletas já feitas.">
 
 
 
@@ -31,9 +33,11 @@
 
 <!-- Open Graph (Facebook, LinkedIn) -->
 
-<meta property="og:title" content="Criar e editar formulários">
+<meta property="og:title" content="Criar e editar formulários · Documentação terranode">
 
 
+
+<meta property="og:description" content="Monte o formulário de coleta no terranode: perguntas obrigatórias, validações e perguntas condicionais, editáveis sem invalidar coletas já feitas.">
 
 
 
@@ -46,9 +50,11 @@
 
 <!-- Twitter Card -->
 
-<meta name="twitter:title" content="Criar e editar formulários">
+<meta name="twitter:title" content="Criar e editar formulários · Documentação terranode">
 
 
+
+<meta name="twitter:description" content="Monte o formulário de coleta no terranode: perguntas obrigatórias, validações e perguntas condicionais, editáveis sem invalidar coletas já feitas.">
 
 
 
@@ -128,7 +134,7 @@
             </svg>
         </div>
 
-        <span class="sr-only">Toggle Menu</span>
+        <span class="sr-only">Abrir/fechar menu</span>
     </div>
     <span class="flex h-8 items-center text-lg leading-none font-medium">Menu</span>
 </button>
@@ -160,8 +166,8 @@
                     <div class="hidden w-full flex-1 md:flex md:w-auto md:flex-none">
     <button onclick="onSearchBarClick(event)" data-slot="dialog-trigger" data-variant="outline" data-size="default"
     class="search secondary" type="button" aria-haspopup="dialog" aria-controls="search-dialog" data-state="closed">
-    <span class="hidden lg:inline-flex">Search documentation...</span>
-    <span class="inline-flex lg:hidden">Search...</span>
+    <span class="hidden lg:inline-flex">Pesquisar na documentação...</span>
+    <span class="inline-flex lg:hidden">Pesquisar...</span>
 </button>
 </div>
 <dialog id="search-dialog" onclick="onSearchDialogClick(event)"
@@ -177,7 +183,7 @@
 </svg>
                 <input data-slot="command-input"
                     class="placeholder:text-muted-foreground flex h-10 w-full rounded-md bg-transparent py-3 text-sm outline-hidden disabled:cursor-not-allowed disabled:opacity-50"
-                    placeholder="Search documentation..." cmdk-input="" autocomplete="off" autocorrect="off"
+                    placeholder="Pesquisar na documentação..." cmdk-input="" autocomplete="off" autocorrect="off"
                     spellcheck="false" aria-label="Search documentation" type="search" value=""
                     oninput="onInputHandler(event)">
             </div>
@@ -201,7 +207,7 @@
                 <div data-orientation="vertical" role="none" data-slot="separator"
     class="bg-border shrink-0 data-[orientation=horizontal]:h-px data-[orientation=horizontal]:w-full data-[orientation=vertical]:h-full data-[orientation=vertical]:w-px">
 </div>
-                <button class="ghost icon" title="Toggle layout" onclick="toggleLayout(event)">
+                <button class="ghost icon" title="Alternar layout" onclick="toggleLayout(event)">
     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
     stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
     class="lucide lucide-gallery-horizontal">
@@ -213,7 +219,7 @@
                 <div data-orientation="vertical" role="none" data-slot="separator"
     class="bg-border shrink-0 data-[orientation=horizontal]:h-px data-[orientation=horizontal]:w-full data-[orientation=vertical]:h-full data-[orientation=vertical]:w-px">
 </div>
-                <button class="ghost icon" onclick="onThemeSwitch(event)" title="Toggle theme">
+                <button class="ghost icon" onclick="onThemeSwitch(event)" title="Alternar tema">
     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
     stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
     class="size-4.5">
@@ -378,6 +384,36 @@
         class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
         
         Sua conta
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../organizacao/configuracoes/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Dados da organização
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../organizacao/assinatura/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Assinatura e faturas
         
         
         
@@ -680,6 +716,21 @@
 </li>
             
             
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../projetos/destino-dos-dados/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Destino dos dados
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
         </ul>
     </div>
 </div>
@@ -869,6 +920,21 @@
 </li>
             
             
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../desenvolvedores/webhooks/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Webhooks
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
         </ul>
     </div>
 </div>
@@ -907,7 +973,7 @@
     <path d="M5 12l6 6"></path>
     <path d="M5 12l6 -6"></path>
 </svg>
-    <span class="sr-only">Previous</span>
+    <span class="sr-only">Anterior</span>
 </a>
           
           
@@ -919,7 +985,7 @@
     <path d="M13 18l6 -6"></path>
     <path d="M13 6l6 6"></path>
 </svg>
-    <span class="sr-only">Next</span>
+    <span class="sr-only">Próximo</span>
 </a>
           
         </div>
@@ -949,48 +1015,52 @@ construtor: o botão <strong>Novo formulário</strong> e a ação <strong>Duplic
 desabilitados para eles. A matriz completa está em
 <a href="../organizacao/papeis-e-permissoes/">Papéis e permissões</a>.</p>
 <h2 id="a-pagina-formularios">A página Formulários<a class="headerlink" href="#a-pagina-formularios" title="Permanent link">&para;</a></h2>
-<p>A página tem duas abas: <strong>Templates</strong>, que abre por padrão, e
-<strong>Formulários</strong>. O título de cada aba mostra a quantidade, como
-<strong>Formulários (12)</strong>. Os modelos são explicados em
+<p>No topo, <strong>Começar por um template</strong> mostra uma linha de modelos, os do
+sistema primeiro. Clicar em um abre o painel de templates nele, e
+<strong>Ver os N templates</strong> abre o painel com todos. Os modelos são explicados em
 <a href="modelos/">Modelos de formulário</a>.</p>
-<p>Na aba <strong>Formulários</strong>, cada linha mostra o nome, quem criou, a data da
-última modificação e em quantos projetos o formulário está em uso. Clicar na
-linha abre o construtor. A busca filtra pelo nome; a lista mostra 25 por
-página, em ordem alfabética.</p>
+<p>Abaixo, <strong>Formulários da Organização</strong> lista os formulários. Cada linha
+mostra o nome e o identificador, em quantos projetos o formulário está em
+uso, quem criou e a data da última modificação. Clicar na linha abre o
+construtor. A busca filtra pelo nome; a lista mostra 25 por página, em ordem
+alfabética.</p>
 <p>O menu da linha oferece só <strong>Duplicar</strong>. Não existe ação de exclusão nesta
 página; veja <a href="#excluir-um-formulario">Excluir um formulário</a>.</p>
-<!-- screenshot: página Formulários na aba Formulários, com a busca, as colunas da lista e o botão Novo formulário -->
+<!-- screenshot: página Formulários com a linha Começar por um template, a busca, as colunas da lista e o botão Novo formulário -->
 
 <h2 id="criar-um-formulario">Criar um formulário<a class="headerlink" href="#criar-um-formulario" title="Permanent link">&para;</a></h2>
-<p>O botão <strong>Novo formulário</strong> abre um menu com quatro pontos de partida:</p>
+<p>O botão <strong>Novo formulário</strong> abre uma janela em dois passos. Em <strong>Origem</strong>,
+você escolhe por onde começar e a prévia ao lado mostra o que vem a seguir.
+No segundo passo, você escolhe a fonte e a prévia mostra os campos que o
+formulário vai ter. <strong>Voltar</strong> retorna à origem sem perder a escolha.</p>
 <div class="table-wrapper"><table>
 <thead>
 <tr>
-<th>Opção</th>
-<th>O que acontece</th>
+<th>Origem</th>
+<th>Segundo passo</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td><strong>Em branco</strong></td>
-<td>Abre o construtor vazio. Nada é salvo até você publicar.</td>
+<td>Não tem: <strong>Abrir o editor</strong> abre o construtor vazio. Nada é salvo até você publicar.</td>
 </tr>
 <tr>
 <td><strong>A partir de um template</strong></td>
-<td>Você escolhe um modelo e o construtor abre com os campos dele copiados. Nada é salvo até você publicar. Veja <a href="modelos/">Modelos de formulário</a>.</td>
+<td>Você escolhe um modelo, vê os campos dele na prévia e escolhe <strong>Usar template</strong>. O construtor abre com os campos copiados; nada é salvo até você publicar. Veja <a href="modelos/">Modelos de formulário</a>.</td>
 </tr>
 <tr>
 <td><strong>A partir de um datasource</strong></td>
-<td>Você escolhe um catálogo e uma fonte de dados vetorial da organização e dá um nome. O formulário é criado na hora, com um campo por coluna, e o construtor abre para revisão.</td>
+<td>Você dá um nome e escolhe um catálogo e uma fonte de dados vetorial da organização. A prévia mostra as colunas e o campo que cada uma vira. <strong>Gerar formulário</strong> cria o formulário na hora, com um campo por coluna, e o construtor abre para revisão.</td>
 </tr>
 <tr>
 <td><strong>Importar do Survey123</strong></td>
-<td>Você envia o XLSForm e o formulário é criado na hora. Veja <a href="importar-survey123/">Importar do Survey123</a>.</td>
+<td>Você envia o XLSForm e escolhe <strong>Importar</strong>. O formulário é criado na hora. Veja <a href="importar-survey123/">Importar do Survey123</a>.</td>
 </tr>
 </tbody>
 </table></div>
-<p>O mesmo menu oferece <strong>Novo template</strong>, para criar um modelo em vez de um
-formulário.</p>
+<p>Para criar um modelo em vez de um formulário, use <strong>Novo template</strong> no
+painel de templates (veja <a href="modelos/">Modelos de formulário</a>).</p>
 <h3 id="a-partir-de-uma-fonte-de-dados">A partir de uma fonte de dados<a class="headerlink" href="#a-partir-de-uma-fonte-de-dados" title="Permanent link">&para;</a></h3>
 <p>Só fontes de dados vetoriais da própria organização servem de origem:
 catálogos públicos, fontes raster e fontes sem tabela não aparecem na lista.
@@ -1037,11 +1107,13 @@ como origem do formulário, só para consulta: nada é sincronizado nem gravado
 de volta nela.</p>
 <h2 id="o-construtor">O construtor<a class="headerlink" href="#o-construtor" title="Permanent link">&para;</a></h2>
 <p>O construtor tem três áreas: à esquerda, a paleta <strong>Adicionar campo</strong>,
-agrupada por tipo (Mídia, Texto, Contato, Documentos, Códigos, Escolha,
-Numérico, Data e Geometria); no centro, a lista <strong>Campos</strong>; à direita, o
-painel <strong>Propriedades do campo</strong> do campo selecionado. Os tipos estão
-descritos em <a href="tipos-de-campo/">Tipos de campo</a>.</p>
+agrupada por tipo (Texto, Numérico, Data, Escolha, Contato, Documentos,
+Códigos, Mídia, Geometria e Consulta); no centro, a lista <strong>Campos</strong>; à
+direita, o painel <strong>Propriedades do campo</strong> do campo selecionado. Os tipos
+estão descritos em <a href="tipos-de-campo/">Tipos de campo</a>.</p>
 <ul>
+<li>A busca no topo da paleta filtra pelo nome do tipo ou do grupo, sem
+  diferenciar acentos; Esc limpa a busca.</li>
 <li>Clicar em um item da paleta acrescenta o campo ao fim da lista; arrastar
   insere na posição escolhida.</li>
 <li>Para reordenar, arraste o campo ou foque a alça e use as setas do teclado.</li>
@@ -1050,6 +1122,13 @@ descritos em <a href="tipos-de-campo/">Tipos de campo</a>.</p>
 <li>Cada campo tem <strong>Rótulo</strong>, <strong>Chave</strong>, <strong>Tipo de campo</strong>, a opção
   <strong>Campo obrigatório</strong>, as propriedades do seu tipo e a seção
   <strong>Mostrar quando...</strong>.</li>
+<li>O rótulo também se edita no próprio cartão: clique no título do campo e
+  digite. No cartão de um campo <strong>Escolha</strong> dá para renomear as opções onde
+  aparecem, acrescentar uma com <strong>Adicionar nova opção…</strong> (ou Enter, a partir
+  de uma opção) e, com o cartão selecionado, remover uma pelo <strong>×</strong>.</li>
+<li>Com um campo ou uma seção selecionado, a tecla Delete (⌫ no Mac) faz o
+  mesmo que <strong>Remover campo</strong> ou <strong>Remover seção</strong>. Enquanto você digita em
+  uma caixa de texto, a tecla só apaga texto.</li>
 <li>Trocar o tipo de um campo que já tem propriedades preenchidas descarta
   essas propriedades; o construtor pede confirmação antes.</li>
 <li><strong>Visualizar</strong> abre a pré-visualização, que mostra o formulário como o
@@ -1096,7 +1175,7 @@ fica sempre visível.</p>
 <td><strong>é igual a</strong>, <strong>é maior que</strong>, <strong>é maior ou igual a</strong>, <strong>é menor que</strong>, <strong>é menor ou igual a</strong></td>
 </tr>
 <tr>
-<td>Qualquer tipo, exceto Consulta por localização e Localização do envio</td>
+<td>Qualquer tipo, exceto Consulta por localização, Consulta por campo e Localização do envio</td>
 <td>foi respondido</td>
 </tr>
 </tbody>
@@ -1112,7 +1191,7 @@ fica sempre visível.</p>
   aceite novas entradas.</li>
 <li>Um campo obrigatório com condição só é obrigatório quando aparece. Uma
   resposta a um campo escondido é recusada pelo servidor.</li>
-<li>O campo Localização do envio não aceita condições.</li>
+<li>A localização do envio não aparece no construtor e não serve de origem.</li>
 </ul>
 <h2 id="salvar-e-revisoes">Salvar e revisões<a class="headerlink" href="#salvar-e-revisoes" title="Permanent link">&para;</a></h2>
 <p>O formulário não tem estado de rascunho ou publicado: ele existe assim que é
@@ -1125,8 +1204,9 @@ não avisa.</p>
 qual revisão foi validada. Mudar só o nome do formulário não cria revisão.</p>
 <p>Publicar é bloqueado enquanto houver um campo sem rótulo, o formulário sem
 nome, uma chave repetida ou inválida, um intervalo de horas invertido, uma
-consulta por localização sem fonte ou coluna, uma localização do envio fora
-dos limites ou uma condição de exibição quebrada. O campo com problema fica
+consulta por localização sem fonte ou coluna, uma consulta por campo
+incompleta ou que compara um campo que não combina com a coluna de busca,
+ou uma condição de exibição quebrada. O campo com problema fica
 marcado na lista.</p>
 <div class="admonition info">
 <p class="admonition-title">Efeito nos projetos</p>
@@ -1162,9 +1242,11 @@ dele. Como vincular e remover formulários de um projeto está em
 <a href="../projetos/camadas-e-formularios/">Camadas e formulários do projeto</a>.</p>
 <h2 id="excluir-um-formulario">Excluir um formulário<a class="headerlink" href="#excluir-um-formulario" title="Permanent link">&para;</a></h2>
 <p>Não há exclusão de formulários no web app. Hoje a exclusão existe só pela
-API (<code>DELETE /api/v1/surveys/{ref}</code>), sem confirmação e sem verificar
-coletas ou projetos; veja <a href="../desenvolvedores/api/">API e SDK</a>. O registro
-é arquivado, não apagado, mas não há como restaurá-lo pela interface.</p>
+API (<code>DELETE /api/v1/surveys/{ref}</code>), sem confirmação; veja
+<a href="../desenvolvedores/api/">API e SDK</a>. A API recusa com <code>409</code> o formulário
+que tem coletas, mesmo que elas tenham sido excluídas, mas não verifica
+projetos. O registro é arquivado, não apagado, mas não há como restaurá-lo
+pela interface.</p>
 <div class="admonition note">
 <p class="admonition-title">Formulário no formato antigo</p>
 <p>Um formulário criado antes do formato atual abre com o aviso
@@ -1280,6 +1362,18 @@ até ser convertido. Peça a conversão à equipe terranode.</p>
                         <a class="text-2xl font-medium" href="../organizacao/conta/">
                             
                             Sua conta
+                            
+                        </a>
+                        
+                        <a class="text-2xl font-medium" href="../organizacao/configuracoes/">
+                            
+                            Dados da organização
+                            
+                        </a>
+                        
+                        <a class="text-2xl font-medium" href="../organizacao/assinatura/">
+                            
+                            Assinatura e faturas
                             
                         </a>
                         
@@ -1412,6 +1506,12 @@ até ser convertido. Peça a conversão à equipe terranode.</p>
                             
                         </a>
                         
+                        <a class="text-2xl font-medium" href="../projetos/destino-dos-dados/">
+                            
+                            Destino dos dados
+                            
+                        </a>
+                        
                     </div>
                     
                 </div>
@@ -1499,6 +1599,12 @@ até ser convertido. Peça a conversão à equipe terranode.</p>
                             
                         </a>
                         
+                        <a class="text-2xl font-medium" href="../desenvolvedores/webhooks/">
+                            
+                            Webhooks
+                            
+                        </a>
+                        
                     </div>
                     
                 </div>
@@ -1517,7 +1623,7 @@ até ser convertido. Peça a conversão à equipe terranode.</p>
                                 
                                 <div id="toc" view-transition-name="toc" class="no-scrollbar overflow-y-auto px-8">
     <div class="flex flex-col gap-2 p-4 pt-0 text-sm">
-        <p class="text-muted-foreground bg-background sticky top-0 h-6 text-xs">On This Page</p>
+        <p class="text-muted-foreground bg-background sticky top-0 h-6 text-xs">Nesta página</p>
         
         
         
@@ -1616,7 +1722,7 @@ até ser convertido. Peça a conversão à equipe terranode.</p>
         <div class="flex h-(--footer-height) items-center justify-between">
             <div class="text-muted-foreground w-full text-center text-xs leading-loose sm:text-sm">
                 
-                <a href="https://github.com/asiffer/mkdocs-shadcn">shadcn theme</a> provided by
+                <a href="https://github.com/asiffer/mkdocs-shadcn">shadcn theme</a> fornecido por
                 <a href="https://github.com/asiffer">@asiffer</a>
             </div>
         </div>

@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="en">
+<html lang="pt">
 
 <head>
     <script>
@@ -16,9 +16,11 @@
     
 
 
-<title>Acompanhar o projeto</title>
+<title>Acompanhamento do projeto · Documentação terranode</title>
 
 
+
+<meta name="description" content="Acompanhe a campanha no terranode enquanto ela acontece: quanto já foi coletado, quem está em campo, os trajetos e o histórico do projeto.">
 
 
 
@@ -31,9 +33,11 @@
 
 <!-- Open Graph (Facebook, LinkedIn) -->
 
-<meta property="og:title" content="Acompanhar o projeto">
+<meta property="og:title" content="Acompanhamento do projeto · Documentação terranode">
 
 
+
+<meta property="og:description" content="Acompanhe a campanha no terranode enquanto ela acontece: quanto já foi coletado, quem está em campo, os trajetos e o histórico do projeto.">
 
 
 
@@ -46,9 +50,11 @@
 
 <!-- Twitter Card -->
 
-<meta name="twitter:title" content="Acompanhar o projeto">
+<meta name="twitter:title" content="Acompanhamento do projeto · Documentação terranode">
 
 
+
+<meta name="twitter:description" content="Acompanhe a campanha no terranode enquanto ela acontece: quanto já foi coletado, quem está em campo, os trajetos e o histórico do projeto.">
 
 
 
@@ -128,7 +134,7 @@
             </svg>
         </div>
 
-        <span class="sr-only">Toggle Menu</span>
+        <span class="sr-only">Abrir/fechar menu</span>
     </div>
     <span class="flex h-8 items-center text-lg leading-none font-medium">Menu</span>
 </button>
@@ -160,8 +166,8 @@
                     <div class="hidden w-full flex-1 md:flex md:w-auto md:flex-none">
     <button onclick="onSearchBarClick(event)" data-slot="dialog-trigger" data-variant="outline" data-size="default"
     class="search secondary" type="button" aria-haspopup="dialog" aria-controls="search-dialog" data-state="closed">
-    <span class="hidden lg:inline-flex">Search documentation...</span>
-    <span class="inline-flex lg:hidden">Search...</span>
+    <span class="hidden lg:inline-flex">Pesquisar na documentação...</span>
+    <span class="inline-flex lg:hidden">Pesquisar...</span>
 </button>
 </div>
 <dialog id="search-dialog" onclick="onSearchDialogClick(event)"
@@ -177,7 +183,7 @@
 </svg>
                 <input data-slot="command-input"
                     class="placeholder:text-muted-foreground flex h-10 w-full rounded-md bg-transparent py-3 text-sm outline-hidden disabled:cursor-not-allowed disabled:opacity-50"
-                    placeholder="Search documentation..." cmdk-input="" autocomplete="off" autocorrect="off"
+                    placeholder="Pesquisar na documentação..." cmdk-input="" autocomplete="off" autocorrect="off"
                     spellcheck="false" aria-label="Search documentation" type="search" value=""
                     oninput="onInputHandler(event)">
             </div>
@@ -201,7 +207,7 @@
                 <div data-orientation="vertical" role="none" data-slot="separator"
     class="bg-border shrink-0 data-[orientation=horizontal]:h-px data-[orientation=horizontal]:w-full data-[orientation=vertical]:h-full data-[orientation=vertical]:w-px">
 </div>
-                <button class="ghost icon" title="Toggle layout" onclick="toggleLayout(event)">
+                <button class="ghost icon" title="Alternar layout" onclick="toggleLayout(event)">
     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
     stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
     class="lucide lucide-gallery-horizontal">
@@ -213,7 +219,7 @@
                 <div data-orientation="vertical" role="none" data-slot="separator"
     class="bg-border shrink-0 data-[orientation=horizontal]:h-px data-[orientation=horizontal]:w-full data-[orientation=vertical]:h-full data-[orientation=vertical]:w-px">
 </div>
-                <button class="ghost icon" onclick="onThemeSwitch(event)" title="Toggle theme">
+                <button class="ghost icon" onclick="onThemeSwitch(event)" title="Alternar tema">
     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
     stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
     class="size-4.5">
@@ -378,6 +384,36 @@
         class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
         
         Sua conta
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../../organizacao/configuracoes/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Dados da organização
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../../organizacao/assinatura/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Assinatura e faturas
         
         
         
@@ -680,6 +716,21 @@
 </li>
             
             
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../destino-dos-dados/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Destino dos dados
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
         </ul>
     </div>
 </div>
@@ -869,6 +920,21 @@
 </li>
             
             
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../../desenvolvedores/webhooks/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Webhooks
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
         </ul>
     </div>
 </div>
@@ -907,11 +973,11 @@
     <path d="M5 12l6 6"></path>
     <path d="M5 12l6 -6"></path>
 </svg>
-    <span class="sr-only">Previous</span>
+    <span class="sr-only">Anterior</span>
 </a>
           
           
-          <a id="next-button" class="button secondary icon sm" href="../../dados-de-campo/">
+          <a id="next-button" class="button secondary icon sm" href="../destino-dos-dados/">
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
     stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
     class="tabler-icon tabler-icon-arrow-right">
@@ -919,7 +985,7 @@
     <path d="M13 18l6 -6"></path>
     <path d="M13 6l6 6"></path>
 </svg>
-    <span class="sr-only">Next</span>
+    <span class="sr-only">Próximo</span>
 </a>
           
         </div>
@@ -938,10 +1004,10 @@
 esperar o fim do trabalho: quanto já foi coletado, quem está em campo agora,
 por onde cada pessoa passou e o que mudou no projeto. Esse mesmo registro fica
 guardado e serve depois para saber o que foi feito, quando e por quem.</p>
-<p>A página do projeto mostra o que está acontecendo em campo em três lugares:
-a aba <strong>Visão Geral</strong> (cartões e mapa), as camadas de campo nos mapas do
-projeto e a aba <strong>Atividade</strong> (o registro de tudo o que aconteceu). Esta
-página explica o que cada um mostra e como os números são calculados. Como
+<p>A página do projeto mostra o que está acontecendo em campo na aba <strong>Visão
+Geral</strong> (cartões e mapa), nas camadas de campo, na aba <strong>Coletas</strong> e na aba
+<strong>Atividade</strong> (o registro de tudo o que aconteceu). Esta página explica o que
+cada um mostra e como os números são calculados. Como
 os dados saem do app e chegam ao servidor está em
 <a href="../../dados-de-campo/">Coletas, mídias e sincronização</a>.</p>
 <h2 id="quem-ve-o-que">Quem vê o quê<a class="headerlink" href="#quem-ve-o-que" title="Permanent link">&para;</a></h2>
@@ -973,6 +1039,18 @@ os dados saem do app e chegam ao servidor está em
 <td>Eventos de gestão e só os próprios eventos de campo</td>
 <td>Coletores da organização que não gerenciam o projeto</td>
 </tr>
+<tr>
+<td>Listar e abrir coletas</td>
+<td>Todos os membros da organização</td>
+</tr>
+<tr>
+<td>Aprovar, rejeitar ou reabrir coletas</td>
+<td>Gestores e revisores do projeto com permissão de revisão; ninguém revisa a própria coleta</td>
+</tr>
+<tr>
+<td>Exportar os dados do projeto</td>
+<td>Gestores e editores da organização, ou quem gerencia o projeto</td>
+</tr>
 </tbody>
 </table></div>
 <p>Os papéis estão em <a href="../../organizacao/papeis-e-permissoes/">Papéis e permissões</a>
@@ -981,8 +1059,9 @@ e <a href="../equipe/">Equipe do projeto</a>.</p>
 <p>A aba <strong>Visão Geral</strong> mostra o mapa do projeto com um painel de cartões ao
 lado. Os cartões se atualizam sozinhos quando chega algo do campo ou uma
 decisão de revisão. Todos os números são calculados na hora a partir das coletas
-recebidas; nada fica guardado em cache. O botão <strong>Exportar dados</strong> do
-cabeçalho ainda não faz nada.</p>
+recebidas; nada fica guardado em cache. O botão <strong>Exportar dados</strong> solicita um
+pacote e abre o cartão <strong>Exportações</strong>, na aba <strong>Configurações</strong>, onde você
+acompanha a geração e faz o download.</p>
 <h3 id="o-que-conta-como-coleta">O que conta como coleta<a class="headerlink" href="#o-que-conta-como-coleta" title="Permanent link">&para;</a></h3>
 <p>Uma coleta é uma resposta de formulário recebida em uma sessão de campo do
 projeto, com ou sem geometria. Ela é contada no dia em que a coleta começou
@@ -990,20 +1069,7 @@ no aparelho, no fuso horário do seu navegador.
 Respostas excluídas no app deixam de contar. Em um projeto <strong>Concluído</strong>, os
 cartões param no último dia com coleta.</p>
 <h3 id="cartoes">Cartões<a class="headerlink" href="#cartoes" title="Permanent link">&para;</a></h3>
-<div class="table-wrapper"><table>
-<thead>
-<tr>
-<th>Cartão</th>
-<th>O que mostra</th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>Na ordem do painel:</td>
-<td></td>
-</tr>
-</tbody>
-</table></div>
+<p>Na ordem do painel:</p>
 <div class="table-wrapper"><table>
 <thead>
 <tr>
@@ -1022,7 +1088,7 @@ cartões param no último dia com coleta.</p>
 </tr>
 <tr>
 <td><strong>Equipe agora</strong></td>
-<td>Uma linha por coletor com a situação dele agora e quantas coletas fez hoje e no total. Clicar numa linha filtra o mapa, Coletas recebidas e Revisão por essa pessoa. Em um projeto concluído o cartão vira <strong>Equipe</strong>, com totais e a última coleta de cada pessoa.</td>
+<td>Uma linha por coletor com a situação dele agora e quantas coletas fez hoje e no total. Clicar numa linha filtra o mapa, Coletas recebidas e Revisão por essa pessoa. Em um projeto concluído o cartão vira <strong>Equipe</strong>, com totais e a última coleta de cada pessoa. Quem pode mudar a equipe vê <strong>Convidar membro</strong>, que abre a equipe do projeto ali mesmo; sem nenhum coletor, o cartão mostra <strong>Ninguém em campo</strong>.</td>
 </tr>
 <tr>
 <td><strong>Dias com coleta</strong></td>
@@ -1040,6 +1106,10 @@ cartões param no último dia com coleta.</p>
 </table></div>
 <p>Dias com coleta, Por formulário e Atividade contam o projeto inteiro,
 qualquer que seja o período ou o coletor escolhido na placa.</p>
+<p>Antes da primeira coleta, os cartões já aparecem com tudo zerado, em cinza:
+o gráfico de Coletas recebidas fica no 0, o calendário de Dias com coleta
+conta os dias desde a criação do projeto, e cada formulário aparece com 0 e a
+barra vazia.</p>
 <!-- screenshot: a Visão Geral com o mapa e o painel com os seis cartões preenchidos -->
 
 <h3 id="a-situacao-de-cada-pessoa">A situação de cada pessoa<a class="headerlink" href="#a-situacao-de-cada-pessoa" title="Permanent link">&para;</a></h3>
@@ -1095,8 +1165,8 @@ filtradas.</p>
 <!-- screenshot: o mapa da Visão Geral com dois coletores Em campo, trajetos coloridos e o painel de uma coleta aberto -->
 
 <h2 id="camadas-de-campo">Camadas de campo<a class="headerlink" href="#camadas-de-campo" title="Permanent link">&para;</a></h2>
-<p>Os mapas do projeto (vista <strong>Mapa</strong> da visão geral e aba <strong>Dados
-Vetoriais</strong>, seção <strong>Enviadas neste projeto</strong>) têm três camadas que vêm do
+<p>Os mapas do projeto (vista <strong>Mapa</strong> da visão geral e aba <strong>Fontes
+de Dados</strong>, seção <strong>Enviadas neste projeto</strong>) têm três camadas que vêm do
 campo e se atualizam a cada 2 minutos:</p>
 <div class="table-wrapper"><table>
 <thead>
@@ -1120,9 +1190,21 @@ campo e se atualizam a cada 2 minutos:</p>
 </tr>
 </tbody>
 </table></div>
-<p>Essas camadas são só de leitura e não entram no pacote offline. Os arquivos
-de mídia em si (a foto, o vídeo) ainda não podem ser abertos no web app; o
-mapa mostra onde eles foram capturados e se já subiram.</p>
+<p>Essas camadas são só de leitura e não entram no pacote offline. Na aba
+<strong>Coletas</strong>, imagens verificadas podem ser abertas no tamanho original e
+áudios e vídeos podem ser reproduzidos. Uma mídia que ainda não chegou aparece
+como aguardando envio.</p>
+<h2 id="coletas-e-revisao">Coletas e revisão<a class="headerlink" href="#coletas-e-revisao" title="Permanent link">&para;</a></h2>
+<p>A aba <strong>Coletas</strong> lista as respostas da mais recente para a mais antiga. Você
+pode buscar pelo número ou coletor e filtrar por estado, formulário e pessoa.
+Ao abrir uma coleta, a página mostra as respostas, as mídias verificadas, as
+versões recebidas e o histórico de revisão.</p>
+<p>Quando <strong>Exigir revisão dos pontos</strong> está ligado, novas coletas ficam
+<strong>Aguardando revisão</strong>. Quem pode revisar aprova, rejeita com um comentário ou
+reabre uma coleta já decidida. É possível decidir várias coletas de uma vez.
+Se outra pessoa ou uma nova versão alterar a coleta durante a decisão, o web
+app recarrega o estado atual em vez de sobrescrever a mudança. Ninguém pode
+revisar a própria coleta.</p>
 <h2 id="atividade">Atividade<a class="headerlink" href="#atividade" title="Permanent link">&para;</a></h2>
 <p>A aba <strong>Atividade</strong> é o registro do projeto. O cabeçalho mostra "N eventos
 nos últimos 30 dias" e o fuso horário; os eventos vêm agrupados por dia
@@ -1167,17 +1249,20 @@ com o nome atual.</p>
 <p><strong>Exportar CSV</strong> baixa os eventos que passam pelos filtros atuais, no arquivo
 <code>atividade-&lt;slug&gt;-&lt;data&gt;.csv</code>. O CSV abre direto no Excel e no LibreOffice
 (UTF-8 com BOM) e tem as colunas <code>data_hora</code> (em UTC), <code>tipo</code>, <code>evento</code>,
-<code>detalhe</code>, <code>pessoa</code>, <code>latitude</code>, <code>longitude</code> e <code>dispositivo</code>. É a única
-exportação do projeto hoje: ela exporta eventos, não as respostas dos
-formulários.</p>
+<code>detalhe</code>, <code>pessoa</code>, <code>latitude</code>, <code>longitude</code> e <code>dispositivo</code>. Ele exporta
+eventos, não as respostas dos formulários.</p>
 <!-- screenshot: a aba Atividade com o filtro Tipo de evento aberto e o painel Resumo da atividade à direita -->
 
-<div class="admonition note">
-<p class="admonition-title">O que ainda não existe no web app</p>
-<p>Não há lista nem página de cada coleta, nem exportação das respostas ou
-das mídias; o que chegou do campo é visto pelos mapas, pelos cartões e
-pela aba <strong>Atividade</strong> descritos aqui.</p>
-</div>
+<h2 id="exportacoes">Exportações<a class="headerlink" href="#exportacoes" title="Permanent link">&para;</a></h2>
+<p><strong>Exportar dados</strong> gera um arquivo ZIP com um GeoPackage e as mídias
+verificadas do projeto. O GeoPackage contém uma camada por formulário, além de
+mídias geolocalizadas, trajetos, pontos dos trajetos e o limite do projeto. O
+cartão <strong>Exportações</strong>, na coluna da direita da aba <strong>Configurações</strong>, mostra
+os pacotes em geração e os que estão prontos, e tem o próprio botão
+<strong>Exportar</strong>. Só aparece para quem pode exportar.</p>
+<p>Um pacote pronto pode ser baixado por 7 dias. Se os dados não mudaram, um novo
+pedido reutiliza a exportação que já está na fila ou pronta. Projetos em
+rascunho não podem ser exportados.</p>
 <h2 id="relacionado">Relacionado<a class="headerlink" href="#relacionado" title="Permanent link">&para;</a></h2>
 <ul>
 <li><a href="../../dados-de-campo/">Coletas, mídias e sincronização</a>: como os dados saem do aparelho e chegam ao servidor.</li>
@@ -1202,8 +1287,8 @@ pela aba <strong>Atividade</strong> descritos aqui.</p>
 </a>
     
     
-    <a class="button secondary" href="../../dados-de-campo/">
-    <span class="max-[500px]:hidden truncate">Dados de campo</span>
+    <a class="button secondary" href="../destino-dos-dados/">
+    <span class="max-[500px]:hidden truncate">Destino dos dados</span>
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
     stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
     class="tabler-icon tabler-icon-arrow-right">
@@ -1285,6 +1370,18 @@ pela aba <strong>Atividade</strong> descritos aqui.</p>
                         <a class="text-2xl font-medium" href="../../organizacao/conta/">
                             
                             Sua conta
+                            
+                        </a>
+                        
+                        <a class="text-2xl font-medium" href="../../organizacao/configuracoes/">
+                            
+                            Dados da organização
+                            
+                        </a>
+                        
+                        <a class="text-2xl font-medium" href="../../organizacao/assinatura/">
+                            
+                            Assinatura e faturas
                             
                         </a>
                         
@@ -1417,6 +1514,12 @@ pela aba <strong>Atividade</strong> descritos aqui.</p>
                             
                         </a>
                         
+                        <a class="text-2xl font-medium" href="../destino-dos-dados/">
+                            
+                            Destino dos dados
+                            
+                        </a>
+                        
                     </div>
                     
                 </div>
@@ -1504,6 +1607,12 @@ pela aba <strong>Atividade</strong> descritos aqui.</p>
                             
                         </a>
                         
+                        <a class="text-2xl font-medium" href="../../desenvolvedores/webhooks/">
+                            
+                            Webhooks
+                            
+                        </a>
+                        
                     </div>
                     
                 </div>
@@ -1522,7 +1631,7 @@ pela aba <strong>Atividade</strong> descritos aqui.</p>
                                 
                                 <div id="toc" view-transition-name="toc" class="no-scrollbar overflow-y-auto px-8">
     <div class="flex flex-col gap-2 p-4 pt-0 text-sm">
-        <p class="text-muted-foreground bg-background sticky top-0 h-6 text-xs">On This Page</p>
+        <p class="text-muted-foreground bg-background sticky top-0 h-6 text-xs">Nesta página</p>
         
         
         
@@ -1563,6 +1672,12 @@ pela aba <strong>Atividade</strong> descritos aqui.</p>
         
 
         
+        <a href="#coletas-e-revisao" data-active="false" data-depth="2">
+            Coletas e revisão
+        </a>
+        
+
+        
         <a href="#atividade" data-active="false" data-depth="2">
             Atividade
         </a>
@@ -1572,6 +1687,12 @@ pela aba <strong>Atividade</strong> descritos aqui.</p>
             Exportar CSV
         </a>
         
+        
+
+        
+        <a href="#exportacoes" data-active="false" data-depth="2">
+            Exportações
+        </a>
         
 
         
@@ -1603,7 +1724,7 @@ pela aba <strong>Atividade</strong> descritos aqui.</p>
         <div class="flex h-(--footer-height) items-center justify-between">
             <div class="text-muted-foreground w-full text-center text-xs leading-loose sm:text-sm">
                 
-                <a href="https://github.com/asiffer/mkdocs-shadcn">shadcn theme</a> provided by
+                <a href="https://github.com/asiffer/mkdocs-shadcn">shadcn theme</a> fornecido por
                 <a href="https://github.com/asiffer">@asiffer</a>
             </div>
         </div>

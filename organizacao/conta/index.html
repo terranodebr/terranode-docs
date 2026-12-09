@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 
-<html lang="en">
+<html lang="pt">
 
 <head>
     <script>
@@ -16,9 +16,11 @@
     
 
 
-<title>Sua conta</title>
+<title>Sua conta · Documentação terranode</title>
 
 
+
+<meta name="description" content="Como a conta do terranode é criada por convite e como entrar no web app, no aplicativo de campo e na linha de comando.">
 
 
 
@@ -31,9 +33,11 @@
 
 <!-- Open Graph (Facebook, LinkedIn) -->
 
-<meta property="og:title" content="Sua conta">
+<meta property="og:title" content="Sua conta · Documentação terranode">
 
 
+
+<meta property="og:description" content="Como a conta do terranode é criada por convite e como entrar no web app, no aplicativo de campo e na linha de comando.">
 
 
 
@@ -46,9 +50,11 @@
 
 <!-- Twitter Card -->
 
-<meta name="twitter:title" content="Sua conta">
+<meta name="twitter:title" content="Sua conta · Documentação terranode">
 
 
+
+<meta name="twitter:description" content="Como a conta do terranode é criada por convite e como entrar no web app, no aplicativo de campo e na linha de comando.">
 
 
 
@@ -128,7 +134,7 @@
             </svg>
         </div>
 
-        <span class="sr-only">Toggle Menu</span>
+        <span class="sr-only">Abrir/fechar menu</span>
     </div>
     <span class="flex h-8 items-center text-lg leading-none font-medium">Menu</span>
 </button>
@@ -160,8 +166,8 @@
                     <div class="hidden w-full flex-1 md:flex md:w-auto md:flex-none">
     <button onclick="onSearchBarClick(event)" data-slot="dialog-trigger" data-variant="outline" data-size="default"
     class="search secondary" type="button" aria-haspopup="dialog" aria-controls="search-dialog" data-state="closed">
-    <span class="hidden lg:inline-flex">Search documentation...</span>
-    <span class="inline-flex lg:hidden">Search...</span>
+    <span class="hidden lg:inline-flex">Pesquisar na documentação...</span>
+    <span class="inline-flex lg:hidden">Pesquisar...</span>
 </button>
 </div>
 <dialog id="search-dialog" onclick="onSearchDialogClick(event)"
@@ -177,7 +183,7 @@
 </svg>
                 <input data-slot="command-input"
                     class="placeholder:text-muted-foreground flex h-10 w-full rounded-md bg-transparent py-3 text-sm outline-hidden disabled:cursor-not-allowed disabled:opacity-50"
-                    placeholder="Search documentation..." cmdk-input="" autocomplete="off" autocorrect="off"
+                    placeholder="Pesquisar na documentação..." cmdk-input="" autocomplete="off" autocorrect="off"
                     spellcheck="false" aria-label="Search documentation" type="search" value=""
                     oninput="onInputHandler(event)">
             </div>
@@ -201,7 +207,7 @@
                 <div data-orientation="vertical" role="none" data-slot="separator"
     class="bg-border shrink-0 data-[orientation=horizontal]:h-px data-[orientation=horizontal]:w-full data-[orientation=vertical]:h-full data-[orientation=vertical]:w-px">
 </div>
-                <button class="ghost icon" title="Toggle layout" onclick="toggleLayout(event)">
+                <button class="ghost icon" title="Alternar layout" onclick="toggleLayout(event)">
     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
     stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
     class="lucide lucide-gallery-horizontal">
@@ -213,7 +219,7 @@
                 <div data-orientation="vertical" role="none" data-slot="separator"
     class="bg-border shrink-0 data-[orientation=horizontal]:h-px data-[orientation=horizontal]:w-full data-[orientation=vertical]:h-full data-[orientation=vertical]:w-px">
 </div>
-                <button class="ghost icon" onclick="onThemeSwitch(event)" title="Toggle theme">
+                <button class="ghost icon" onclick="onThemeSwitch(event)" title="Alternar tema">
     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
     stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
     class="size-4.5">
@@ -378,6 +384,36 @@
         class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
         
         Sua conta
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../configuracoes/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Dados da organização
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../assinatura/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Assinatura e faturas
         
         
         
@@ -680,6 +716,21 @@
 </li>
             
             
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../../projetos/destino-dos-dados/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Destino dos dados
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
         </ul>
     </div>
 </div>
@@ -869,6 +920,21 @@
 </li>
             
             
+            
+            <li data-slot="sidebar-menu-item" data-sidebar="menu-item" class="group/menu-item relative">
+    <a data-slot="sidebar-menu-button" data-active="false" data-sidebar="menu-button"
+        data-size="default" href="../../desenvolvedores/webhooks/"
+        class="peer/menu-button flex items-center gap-2 rounded-md p-2 text-left ring-sidebar-ring outline-hidden transition-[width,height,padding] group-has-data-[sidebar=menu-action]/menu-item:pr-8 group-data-[collapsible=icon]:size-8! group-data-[collapsible=icon]:p-2! focus-visible:ring-2 active:bg-sidebar-accent active:text-sidebar-accent-foreground disabled:pointer-events-none disabled:opacity-50 aria-disabled:pointer-events-none aria-disabled:opacity-50 data-[active=true]:font-medium data-[active=true]:text-sidebar-accent-foreground data-[state=open]:hover:bg-sidebar-accent data-[state=open]:hover:text-sidebar-accent-foreground [&>span:last-child]:truncate [&>svg]:size-4 [&>svg]:shrink-0 hover:bg-sidebar-accent hover:text-sidebar-accent-foreground relative h-[30px] w-fit overflow-visible border border-transparent text-[0.8rem] font-medium after:absolute after:inset-x-0 after:-inset-y-1 after:z-0 after:rounded-md data-[active=true]:border-accent data-[active=true]:bg-accent 3xl:fixed:w-full 3xl:fixed:max-w-48">
+        
+        Webhooks
+        
+        
+        
+        
+    </a>
+</li>
+            
+            
         </ul>
     </div>
 </div>
@@ -907,11 +973,11 @@
     <path d="M5 12l6 6"></path>
     <path d="M5 12l6 -6"></path>
 </svg>
-    <span class="sr-only">Previous</span>
+    <span class="sr-only">Anterior</span>
 </a>
           
           
-          <a id="next-button" class="button secondary icon sm" href="../membros/">
+          <a id="next-button" class="button secondary icon sm" href="../configuracoes/">
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
     stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
     class="tabler-icon tabler-icon-arrow-right">
@@ -919,7 +985,7 @@
     <path d="M13 18l6 -6"></path>
     <path d="M13 6l6 6"></path>
 </svg>
-    <span class="sr-only">Next</span>
+    <span class="sr-only">Próximo</span>
 </a>
           
         </div>
@@ -934,29 +1000,62 @@
   </div>
   <div class="typography w-full flex-1 *:data-[slot=alert]:first:mt-0">
     <h1 id="sua-conta">Sua conta<a class="headerlink" href="#sua-conta" title="Permanent link">&para;</a></h1>
-<p>Você usa uma única conta para tudo no terranode: o web app, o aplicativo de
-campo e a linha de comando. Não existe uma página de cadastro. Quem decide
-quem entra em uma organização é quem a administra, por meio de convites, e
-cada pessoa já chega com o papel que vai ter. Esta página explica como a conta
-é criada e como entrar em cada lugar.</p>
-<p>Sua conta no terranode nasce de um convite. Não existe cadastro público: a
-equipe terranode cria a organização e o primeiro Gestor, e a partir daí cada
-Gestor convida as outras pessoas. Quando você aceita o convite, a conta é
-criada (ou a organização é adicionada à conta que você já tem) e você entra
-direto no web app.</p>
+<p>Você usa uma única conta no web app e no aplicativo de campo; a linha de
+comando usa uma chave de API da organização. Quem decide quem entra em uma organização é quem
+a administra, por meio de convites, e cada pessoa já chega com o papel que vai
+ter. Esta página explica como a conta é criada e como entrar em cada lugar.</p>
 <p>Esta página vale para todo mundo, qualquer que seja o papel. Para convidar
 alguém, veja <a href="../membros/">Membros e convites</a>.</p>
 <h2 id="como-a-conta-nasce">Como a conta nasce<a class="headerlink" href="#como-a-conta-nasce" title="Permanent link">&para;</a></h2>
 <p>Há duas situações:</p>
 <ul>
-<li><strong>Sua organização ainda não existe no terranode.</strong> A equipe terranode cria a
-  organização e cadastra a primeira pessoa como Gestor. Combine isso com o seu
-  contato na terranode.</li>
+<li><strong>Sua organização ainda não existe no terranode.</strong> Se a tela de entrada
+  mostra <strong>Criar conta</strong>, você mesmo cria a conta e a organização e entra
+  nela como Gestor; veja <a href="#criar-uma-conta-e-uma-organizacao">Criar uma conta e uma organização</a>.
+  Se a tela mostra <strong>Fale com o administrador</strong>, o cadastro não está aberto:
+  a equipe terranode cria a organização e cadastra a primeira pessoa como
+  Gestor. Combine isso com o seu contato na terranode.</li>
 <li><strong>Sua organização já existe.</strong> Um Gestor envia um convite para o seu e-mail.
-  Ao aceitar, você vira membro com o papel escolhido por quem convidou.</li>
+  Ao aceitar, você vira membro com o papel escolhido por quem convidou. Não
+  use <strong>Criar conta</strong> nesse caso: ela cria uma organização nova, separada da
+  que convidou você.</li>
 </ul>
-<p>A tela de entrada não tem botão de cadastro. Se você chegou nela sem convite,
-peça um a quem administra a sua organização.</p>
+<h2 id="criar-uma-conta-e-uma-organizacao">Criar uma conta e uma organização<a class="headerlink" href="#criar-uma-conta-e-uma-organizacao" title="Permanent link">&para;</a></h2>
+<p>Disponível quando a tela de entrada mostra <strong>Não tem uma conta? Criar conta</strong>.
+O cadastro tem quatro etapas, e quem o faz vira o Gestor da organização.</p>
+<ol>
+<li><strong>Conta.</strong> Em <strong>Criar conta</strong>, informe <strong>Seu nome</strong>, o <strong>E-mail de
+   trabalho</strong> e a <strong>Senha</strong> duas vezes, e aceite os Termos de uso e a Política
+   de privacidade. Se não quiser que o seu uso seja analisado, marque <strong>Não
+   quero que meu uso seja analisado</strong>; veja
+   <a href="#analise-de-uso">Análise de uso</a>. Escolha <strong>Criar conta</strong>: você já entra
+   no web app.</li>
+<li><strong>Confirmação.</strong> Abra o link do e-mail "Confirme seu endereço no
+   TerraNode", neste ou em outro aparelho. A página do cadastro percebe a
+   confirmação sozinha em poucos segundos e segue para a próxima etapa. Se o
+   e-mail não chegar, use <strong>Reenviar link</strong>.</li>
+<li><strong>Organização.</strong> Informe o <strong>Nome da organização</strong> e, se quiser, o
+   <strong>Site</strong>. Escolha <strong>Criar organização</strong>.</li>
+<li><strong>Equipe.</strong> Convide quem vai trabalhar com você, uma linha por pessoa, cada
+   uma com o seu papel. Colar uma lista de e-mails cria uma linha por
+   endereço. Escolha <strong>Enviar convites</strong> ou <strong>Pular por agora</strong>: dá para
+   convidar depois, em <a href="../membros/">Membros e convites</a>.</li>
+</ol>
+<p>No fim, a página <strong>Tudo pronto</strong> resume a organização e os convites enviados
+e sugere os próximos passos. Se você sair no meio do cadastro, ao entrar de
+novo o web app volta para a etapa que falta.</p>
+<!-- screenshot: etapa Conta do cadastro, com os campos e a lista de requisitos da senha -->
+
+<p>Regras que valem aqui:</p>
+<ul>
+<li>A senha segue as mesmas regras da senha de convite, abaixo. A página mostra
+  quais requisitos já foram atendidos enquanto você digita.</li>
+<li>Um e-mail só pode ter uma conta, sem distinguir maiúsculas de minúsculas.
+  Se o endereço já tem conta, entre com ela
+  ou use <strong>Esqueceu a senha?</strong>.</li>
+<li>Cada conta cria uma organização por este caminho. Uma conta que já é membro
+  de uma organização não vê o cadastro.</li>
+</ul>
 <h2 id="aceitar-um-convite">Aceitar um convite<a class="headerlink" href="#aceitar-um-convite" title="Permanent link">&para;</a></h2>
 <p>O convite chega por e-mail com o assunto "Você foi convidado para
 <em>organização</em> no TerraNode". O link vale por 7 dias e funciona uma única vez.</p>
@@ -964,7 +1063,10 @@ peça um a quem administra a sua organização.</p>
 <li>Abra o link do e-mail. A página mostra <strong>Entre para <em>organização</em></strong> e o
    papel com que você foi convidado.</li>
 <li>Se o seu e-mail ainda não tem conta, preencha <strong>Seu nome</strong> e escolha uma
-   <strong>Senha</strong>. Se já tem, a página avisa que aceitar adiciona esta organização
+   <strong>Senha</strong>. Uma conta existente ainda não verificada também precisa de uma
+   nova senha; o aceite encerra suas sessões e tokens anteriores. Junto com a
+   senha, a página oferece <strong>Não quero que meu uso seja analisado</strong>; veja
+   <a href="#analise-de-uso">Análise de uso</a>. Se a conta já foi verificada, a página avisa que aceitar adiciona esta organização
    à sua conta e não pede senha.</li>
 <li>Escolha <strong>Aceitar convite</strong>. Você entra no web app e vai direto para
    <strong>Projetos</strong>.</li>
@@ -994,11 +1096,16 @@ organização até a confirmação.</p>
 <li>O link vale por 3 dias e funciona uma única vez.</li>
 <li>Se o link expirou, entre no web app e use <strong>Enviar novo link</strong>. O novo
   e-mail vai para o endereço da sua conta.</li>
+<li>A tela percebe sozinha, em poucos segundos, quando o endereço é confirmado
+  em outra aba ou aparelho. Quem abre o link em um navegador sem sessão vê
+  "Endereço confirmado. Entre para continuar." e o link <strong>Entrar</strong>.</li>
+<li>Durante o cadastro, essa tela é a etapa <strong>Confirmação</strong>, com o botão
+  <strong>Reenviar link</strong>.</li>
 </ul>
 <!-- screenshot: tela "Confirme seu endereço" com os botões Enviar novo link e Sair -->
 
 <h2 id="entrar">Entrar<a class="headerlink" href="#entrar" title="Permanent link">&para;</a></h2>
-<p>A mesma conta serve para as três formas de usar o terranode:</p>
+<p>A mesma conta serve para o web app e o app de campo:</p>
 <div class="table-wrapper"><table>
 <thead>
 <tr>
@@ -1018,13 +1125,10 @@ organização até a confirmação.</p>
 <td>E-mail e senha na tela de entrada do app. O app registra o aparelho automaticamente; veja <a href="../../app/">Instalar e entrar</a>.</td>
 <td>30 dias</td>
 </tr>
-<tr>
-<td>Linha de comando</td>
-<td><code>tn auth login</code>; veja <a href="../../desenvolvedores/cli/">Linha de comando tn</a>.</td>
-<td>30 dias</td>
-</tr>
 </tbody>
 </table></div>
+<p>A linha de comando não entra com a sua conta: ela usa uma chave de API da
+organização; veja <a href="../../desenvolvedores/cli/">Linha de comando tn</a>.</p>
 <p>Se o e-mail ou a senha estiverem errados, o web app mostra "E-mail ou senha
 incorretos." e não diz qual dos dois está errado.</p>
 <p>Para sair do web app, abra o menu da sua conta no canto superior (suas
@@ -1041,40 +1145,70 @@ iniciais, nome e papel) e escolha <strong>Sair</strong>.</p>
 <p>O link vale por 3 dias e funciona uma única vez. A nova senha segue as mesmas
 regras da senha de convite.</p>
 <div class="admonition warning">
-<p class="admonition-title">Redefinir a senha encerra as sessões do CLI e do app</p>
-<p>Ao salvar a nova senha, todas as sessões abertas no app de campo e na
-linha de comando são encerradas na hora. Entre de novo em cada aparelho e
-rode <code>tn auth login</code> outra vez. O app registra o aparelho novamente ao
-entrar. As sessões abertas no navegador continuam valendo.</p>
+<p class="admonition-title">Redefinir a senha encerra as sessões do app</p>
+<p>Ao salvar a nova senha, todas as sessões abertas no app de campo são
+encerradas na hora. Entre de novo em cada aparelho; o app registra o
+aparelho novamente ao entrar. As sessões abertas no navegador também são
+invalidadas. As chaves de API da linha de comando não mudam.</p>
 </div>
 <p>Hoje não há como trocar a senha ou o e-mail de dentro do web app. Para trocar
 a senha, use o fluxo acima mesmo sabendo a senha atual.</p>
-<h2 id="nenhuma-organizacao-disponivel">Nenhuma organização disponível<a class="headerlink" href="#nenhuma-organizacao-disponivel" title="Permanent link">&para;</a></h2>
-<p>Se você entra e vê <strong>Nenhuma organização disponível</strong> na página de projetos,
-sua conta existe mas não faz parte de nenhuma organização ativa. Isso
-acontece quando você foi removido de uma organização ou quando ela foi
-desativada. Peça um novo convite a um Gestor: aceitar o convite reativa a sua
-participação.</p>
+<h2 id="minha-conta">Minha conta<a class="headerlink" href="#minha-conta" title="Permanent link">&para;</a></h2>
+<p>Abra o menu da sua conta no canto superior direito (o círculo com suas
+iniciais) e escolha <strong>Minha conta</strong>. O menu mostra seu nome, seu e-mail, a
+organização e o seu papel nela. A página vale para qualquer papel.</p>
+<ul>
+<li><strong>Perfil</strong>: altere <strong>Seu nome</strong> e escolha <strong>Salvar</strong>. O nome aparece no
+  menu da conta e para o resto da equipe. O e-mail aparece, mas ainda não
+  pode ser trocado.</li>
+<li><strong>Privacidade</strong>: o controle <strong>Permitir análise de uso</strong>; veja abaixo.</li>
+</ul>
+<h3 id="analise-de-uso">Análise de uso<a class="headerlink" href="#analise-de-uso" title="Permanent link">&para;</a></h3>
+<p>O TerraNode registra como o produto é usado (por exemplo, quais telas e
+ações são mais usadas) para melhorar o produto. Esses registros levam um
+identificador da conta, nunca o seu nome ou o seu e-mail. O endereço IP
+também não é enviado.</p>
+<p>Você pode se opor a isso a qualquer momento: em <strong>Minha conta</strong>, desligue
+<strong>Permitir análise de uso</strong>. A partir daí, nada do que você faz é
+registrado, nem no web app nem no app de campo. Também dá para fazer essa
+escolha ao criar a conta ou ao aceitar um convite.</p>
+<ul>
+<li>A escolha vale para a sua conta, em qualquer aparelho. Quem entrar depois
+  no mesmo navegador segue a escolha da própria conta.</li>
+<li>Religar o controle volta a registrar o uso daí em diante.</li>
+<li>Desligar não apaga o que foi registrado antes.</li>
+<li>Relatórios de erro técnico continuam sendo enviados, porque servem para
+  encontrar e corrigir falhas.</li>
+</ul>
+<h2 id="conta-sem-organizacao">Conta sem organização<a class="headerlink" href="#conta-sem-organizacao" title="Permanent link">&para;</a></h2>
+<p>Se você entra e vê <strong>Sua conta não está em nenhuma organização</strong>, sua conta
+existe mas não faz parte de nenhuma organização ativa. Isso acontece quando
+você foi removido de uma organização ou quando ela foi desativada. Peça um
+novo convite a um Gestor: aceitar o convite reativa a sua participação. A
+tela só oferece <strong>Sair</strong>.</p>
+<p>Onde o cadastro está aberto, a mesma conta vê a etapa <strong>Crie sua
+organização</strong> em vez dessa tela. Crie uma organização só se for mesmo uma
+nova; para voltar à antiga, peça o convite.</p>
 <h2 id="mais-de-uma-organizacao">Mais de uma organização<a class="headerlink" href="#mais-de-uma-organizacao" title="Permanent link">&para;</a></h2>
 <p>Uma conta pode ser membro de várias organizações, cada uma com o seu papel.</p>
 <ul>
-<li><strong>Web app</strong>: não há troca de organização. O web app mostra sempre uma só, a
-  que você entrou mais recentemente. Para trabalhar em outra, use a linha de
-  comando.</li>
-<li><strong>Linha de comando</strong>: <code>tn auth login</code> escolhe a organização sozinho quando
-  você tem uma só. Com mais de uma, ele lista todas e pede
-  <code>tn config set-org &lt;organização&gt;</code>.</li>
+<li><strong>Web app</strong>: não há seletor nem uma organização ativa escolhida pelo usuário.
+  O web app usa a participação ativa mais recente retornada pela conta. Todas
+  as abas usam essa mesma organização; não é possível manter organizações
+  diferentes em abas diferentes. Para trabalhar em outra, use a linha de
+  comando ou a API.</li>
+<li><strong>Linha de comando</strong>: cada chave de API pertence a uma organização; para
+  trabalhar em outra, configure uma chave dela.</li>
 <li><strong>API</strong>: informe a organização no cabeçalho <code>X-Organization</code>; veja
   <a href="../../desenvolvedores/api/">API e SDK</a>.</li>
 </ul>
-<p>Para ver em quais organizações você está e o que pode fazer em cada uma, rode
-<code>tn auth whoami</code> ou consulte <a href="../papeis-e-permissoes/">Papéis e permissões</a>.</p>
+<p>O que cada papel pode fazer está em <a href="../papeis-e-permissoes/">Papéis e permissões</a>.</p>
 <h2 id="relacionado">Relacionado<a class="headerlink" href="#relacionado" title="Permanent link">&para;</a></h2>
 <ul>
 <li><a href="../membros/">Membros e convites</a>: como convidar o resto da equipe.</li>
 <li><a href="../papeis-e-permissoes/">Papéis e permissões</a>: o que o seu papel permite fazer.</li>
 <li><a href="../../app/">Instalar e entrar</a>: entrar no aplicativo de campo com a mesma conta.</li>
-<li><a href="../../desenvolvedores/cli/">Linha de comando tn</a>: entrar pela linha de comando.</li>
+<li><a href="../../desenvolvedores/cli/">Linha de comando tn</a>: configurar a chave de API da linha de comando.</li>
 <li><a href="../../conceitos/">Conceitos</a>: o que são organização, membro e papel.</li>
 </ul>
   </div>
@@ -1093,8 +1227,8 @@ participação.</p>
 </a>
     
     
-    <a class="button secondary" href="../membros/">
-    <span class="max-[500px]:hidden truncate">Membros e convites</span>
+    <a class="button secondary" href="../configuracoes/">
+    <span class="max-[500px]:hidden truncate">Dados da organização</span>
     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none"
     stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
     class="tabler-icon tabler-icon-arrow-right">
@@ -1176,6 +1310,18 @@ participação.</p>
                         <a class="text-2xl font-medium" href="./">
                             
                             Sua conta
+                            
+                        </a>
+                        
+                        <a class="text-2xl font-medium" href="../configuracoes/">
+                            
+                            Dados da organização
+                            
+                        </a>
+                        
+                        <a class="text-2xl font-medium" href="../assinatura/">
+                            
+                            Assinatura e faturas
                             
                         </a>
                         
@@ -1308,6 +1454,12 @@ participação.</p>
                             
                         </a>
                         
+                        <a class="text-2xl font-medium" href="../../projetos/destino-dos-dados/">
+                            
+                            Destino dos dados
+                            
+                        </a>
+                        
                     </div>
                     
                 </div>
@@ -1395,6 +1547,12 @@ participação.</p>
                             
                         </a>
                         
+                        <a class="text-2xl font-medium" href="../../desenvolvedores/webhooks/">
+                            
+                            Webhooks
+                            
+                        </a>
+                        
                     </div>
                     
                 </div>
@@ -1413,13 +1571,19 @@ participação.</p>
                                 
                                 <div id="toc" view-transition-name="toc" class="no-scrollbar overflow-y-auto px-8">
     <div class="flex flex-col gap-2 p-4 pt-0 text-sm">
-        <p class="text-muted-foreground bg-background sticky top-0 h-6 text-xs">On This Page</p>
+        <p class="text-muted-foreground bg-background sticky top-0 h-6 text-xs">Nesta página</p>
         
         
         
         
         <a href="#como-a-conta-nasce" data-active="false" data-depth="2">
             Como a conta nasce
+        </a>
+        
+
+        
+        <a href="#criar-uma-conta-e-uma-organizacao" data-active="false" data-depth="2">
+            Criar uma conta e uma organização
         </a>
         
 
@@ -1448,8 +1612,20 @@ participação.</p>
         
 
         
-        <a href="#nenhuma-organizacao-disponivel" data-active="false" data-depth="2">
-            Nenhuma organização disponível
+        <a href="#minha-conta" data-active="false" data-depth="2">
+            Minha conta
+        </a>
+        
+        
+        <a href="#analise-de-uso" data-active="false" data-depth="3">
+            Análise de uso
+        </a>
+        
+        
+
+        
+        <a href="#conta-sem-organizacao" data-active="false" data-depth="2">
+            Conta sem organização
         </a>
         
 
@@ -1488,7 +1664,7 @@ participação.</p>
         <div class="flex h-(--footer-height) items-center justify-between">
             <div class="text-muted-foreground w-full text-center text-xs leading-loose sm:text-sm">
                 
-                <a href="https://github.com/asiffer/mkdocs-shadcn">shadcn theme</a> provided by
+                <a href="https://github.com/asiffer/mkdocs-shadcn">shadcn theme</a> fornecido por
                 <a href="https://github.com/asiffer">@asiffer</a>
             </div>
         </div>
