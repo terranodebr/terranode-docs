@@ -1072,11 +1072,13 @@ recusa o slug como ambíguo; use o id.</p>
 <h2 id="catalogos-de-dados-publicos">Catálogos de Dados públicos<a class="headerlink" href="#catalogos-de-dados-publicos" title="Permanent link">&para;</a></h2>
 <p>Os catálogos com origem <strong>Dados públicos</strong> são espelhos administrados pela
 terranode. A equipe cadastra a fonte oficial, e o terranode busca os dados,
-valida e publica as fontes de dados sem intervenção sua. Hoje existem cinco
-espelhos:</p>
+valida e publica as fontes de dados sem intervenção sua. Há um catálogo por
+órgão, e um catálogo pode reunir vários espelhos, cada um com a própria
+cadência. Hoje são 22 espelhos em 12 catálogos:</p>
 <div class="table-wrapper"><table>
 <thead>
 <tr>
+<th>Catálogo</th>
 <th>Fonte oficial</th>
 <th>Conteúdo</th>
 <th>Fonte de dados</th>
@@ -1084,32 +1086,148 @@ espelhos:</p>
 </thead>
 <tbody>
 <tr>
-<td>IBGE, Malha Municipal</td>
+<td>IBGE</td>
+<td>Malha Municipal</td>
 <td>Limites dos municípios</td>
 <td><code>municipios</code></td>
 </tr>
 <tr>
-<td>ANM, SIGMINE</td>
+<td>IBGE</td>
+<td>Biomas</td>
+<td>Biomas e Sistema Costeiro-Marinho, 1:250.000</td>
+<td><code>biomas</code></td>
+</tr>
+<tr>
+<td>IBGE</td>
+<td>Amazônia Legal</td>
+<td>Limite da Amazônia Legal</td>
+<td><code>amazonia-legal</code></td>
+</tr>
+<tr>
+<td>ANM</td>
+<td>SIGMINE</td>
 <td>Processos minerários</td>
 <td><code>processos</code></td>
 </tr>
 <tr>
-<td>MMA, CNUC</td>
+<td>MMA</td>
+<td>CNUC</td>
 <td>Unidades de conservação</td>
 <td><code>unidades-de-conservacao</code></td>
 </tr>
 <tr>
 <td>FUNAI</td>
 <td>Terras indígenas</td>
+<td>Terras indígenas</td>
 <td><code>terras-indigenas</code></td>
 </tr>
 <tr>
 <td>INCRA</td>
+<td>Quilombolas</td>
 <td>Áreas de quilombolas</td>
 <td><code>areas-de-quilombolas</code></td>
 </tr>
+<tr>
+<td>INPE</td>
+<td>PRODES</td>
+<td>Desmatamento anual na Amazônia Legal</td>
+<td><code>prodes-amazonia-legal</code></td>
+</tr>
+<tr>
+<td>INPE</td>
+<td>DETER</td>
+<td>Alertas de desmatamento na Amazônia</td>
+<td><code>deter-amazonia</code></td>
+</tr>
+<tr>
+<td>INPE</td>
+<td>DETER</td>
+<td>Alertas de desmatamento no Cerrado</td>
+<td><code>deter-cerrado</code></td>
+</tr>
+<tr>
+<td>DNIT</td>
+<td>SNV</td>
+<td>Trechos rodoviários da versão vigente do SNV</td>
+<td><code>snv-rodoviario</code></td>
+</tr>
+<tr>
+<td>ANA</td>
+<td>BHAE</td>
+<td>Trechos de drenagem da Base Hidrográfica Atlas-Estudos</td>
+<td><code>bhae-trechos-drenagem</code></td>
+</tr>
+<tr>
+<td>ANA</td>
+<td>BHAE</td>
+<td>Áreas de drenagem (simplificadas a 100 m)</td>
+<td><code>bhae-areas-drenagem</code></td>
+</tr>
+<tr>
+<td>ANA</td>
+<td>DHN250</td>
+<td>Regiões hidrográficas: macro, meso e micro</td>
+<td><code>regioes-hidrograficas-macro</code>, <code>regioes-hidrograficas-meso</code>, <code>regioes-hidrograficas-micro</code></td>
+</tr>
+<tr>
+<td>ANA</td>
+<td>SNISB</td>
+<td>Barragens cadastradas</td>
+<td><code>barragens-snisb</code></td>
+</tr>
+<tr>
+<td>ANA</td>
+<td>Outorgas</td>
+<td>Outorgas federais de uso de recursos hídricos, vigentes e vencidas</td>
+<td><code>outorgas-federais</code></td>
+</tr>
+<tr>
+<td>ANEEL</td>
+<td>SIGEL</td>
+<td>Usinas, uma fonte de dados por tipo (eólicas, hidrelétricas, PCHs, CGHs, termelétricas, termonucleares, undielétricas e fotovoltaicas), em todas as fases</td>
+<td><code>usinas-eolicas</code>, <code>usinas-hidreletricas</code>, <code>pequenas-centrais-hidreletricas</code>, <code>centrais-geradoras-hidreletricas</code>, <code>usinas-termeletricas</code>, <code>usinas-termonucleares</code>, <code>centrais-geradoras-undieletricas</code>, <code>usinas-fotovoltaicas</code></td>
+</tr>
+<tr>
+<td>EPE</td>
+<td>Webmap EPE</td>
+<td>Linhas de transmissão e subestações, em operação e planejadas</td>
+<td><code>linhas-de-transmissao</code>, <code>linhas-de-transmissao-planejadas</code>, <code>subestacoes</code>, <code>subestacoes-planejadas</code></td>
+</tr>
+<tr>
+<td>SGB</td>
+<td>Geologia</td>
+<td>Mapa geológico integrado do Brasil, 1:1.000.000</td>
+<td><code>geologia-1m</code></td>
+</tr>
+<tr>
+<td>SGB</td>
+<td>Recursos minerais</td>
+<td>Ocorrências de recursos minerais</td>
+<td><code>ocorrencias-minerais</code></td>
+</tr>
+<tr>
+<td>SGB</td>
+<td>Geodiversidade</td>
+<td>Geodiversidade do Brasil, 1:1.000.000</td>
+<td><code>geodiversidade-1m</code></td>
+</tr>
+<tr>
+<td>IBAMA</td>
+<td>Áreas embargadas</td>
+<td>Termos de embargo do IBAMA</td>
+<td><code>areas-embargadas</code></td>
+</tr>
 </tbody>
 </table></div>
+<p>Os alertas do DETER chegam completos a cada publicação do INPE. Um alerta que
+o INPE retira da base some da fonte de dados na atualização seguinte. O SNV
+traz só a versão vigente, e as anteriores não ficam na fonte de dados.</p>
+<p>Os espelhos publicam os atributos como o órgão os publica, inclusive nomes e
+CPF ou CNPJ quando a fonte oficial os traz (por exemplo, nos embargos do
+IBAMA e nos proprietários das usinas). As linhas sem geometria também entram:
+aparecem na <strong>Tabela de atributos</strong>, mas não no mapa. Nos embargos do IBAMA,
+parte dos registros é um ponto com um pequeno círculo em volta, e não o
+polígono da área embargada.</p>
 <p>Na página do catálogo, o aviso informa que as fontes são atualizadas
 automaticamente a partir de fontes públicas e que envios manuais não são
 aceitos.</p>
@@ -1124,8 +1242,9 @@ aceitos.</p>
   fonte de dados é substituída no lugar, com o mesmo slug: as camadas de
   projeto que a usam continuam válidas e os pacotes offline são refeitos.</li>
 <li>Se uma camada perder mais de 10 % das feições em relação à versão
-  publicada, ou desaparecer da fonte oficial, a atualização fica retida para a
-  equipe terranode verificar. Nada muda para você até a liberação.</li>
+  publicada, desaparecer da fonte oficial ou chegar com um número de feições
+  diferente do que a fonte informa, a atualização fica retida para a equipe
+  terranode verificar. Nada muda para você até a liberação.</li>
 </ul>
 <h3 id="proveniencia">Proveniência<a class="headerlink" href="#proveniencia" title="Permanent link">&para;</a></h3>
 <p>Cada fonte de dados de um espelho mostra, na <strong>Visão geral</strong>, de onde os

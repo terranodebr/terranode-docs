@@ -20,7 +20,7 @@
 
 
 
-<meta name="description" content="As abas Assinatura e Faturas do terranode: plano atual, próxima cobrança, forma de pagamento e histórico de faturas da organização.">
+<meta name="description" content="As abas Assinatura e Faturas do terranode: plano atual, complementos, próxima cobrança, forma de pagamento e histórico de faturas.">
 
 
 
@@ -37,7 +37,7 @@
 
 
 
-<meta property="og:description" content="As abas Assinatura e Faturas do terranode: plano atual, próxima cobrança, forma de pagamento e histórico de faturas da organização.">
+<meta property="og:description" content="As abas Assinatura e Faturas do terranode: plano atual, complementos, próxima cobrança, forma de pagamento e histórico de faturas.">
 
 
 
@@ -54,7 +54,7 @@
 
 
 
-<meta name="twitter:description" content="As abas Assinatura e Faturas do terranode: plano atual, próxima cobrança, forma de pagamento e histórico de faturas da organização.">
+<meta name="twitter:description" content="As abas Assinatura e Faturas do terranode: plano atual, complementos, próxima cobrança, forma de pagamento e histórico de faturas.">
 
 
 
@@ -1003,95 +1003,274 @@
 <p>As abas <strong>Assinatura</strong> e <strong>Faturas</strong>, em <strong>Configurações</strong>, mostram o que a
 organização paga e como paga. Só o Gestor vê essas abas.</p>
 <h2 id="assinatura">Assinatura<a class="headerlink" href="#assinatura" title="Permanent link">&para;</a></h2>
-<h3 id="o-plano-atual">O plano atual<a class="headerlink" href="#o-plano-atual" title="Permanent link">&para;</a></h3>
-<p>O cartão do plano mostra o nome do plano, a situação e o valor por mês ou por
-ano. Em um plano pago, mostra também a próxima cobrança: a data, o valor e a
-forma de pagamento que vai pagá-la.</p>
-<ul>
-<li><strong>Teste grátis:</strong> mostra até quando vai o teste. Escolha um plano para
-  continuar depois dele.</li>
-<li><strong>Expirado:</strong> o plano acabou. Escolha um plano para voltar a usar todos os
-  recursos.</li>
-</ul>
-<h3 id="formas-de-pagamento">Formas de pagamento<a class="headerlink" href="#formas-de-pagamento" title="Permanent link">&para;</a></h3>
-<p>Há duas formas de pagamento automático. Antes de adicionar uma, cadastre os
-<strong>Dados de cobrança</strong>.</p>
-<ul>
-<li><strong>Pix Automático:</strong> você informa um valor máximo por cobrança e autoriza no
-  app do banco. O valor começa preenchido com o valor atual do plano e não
-  pode ficar abaixo dele. Deixe uma folga se pretende fazer upgrade. Enquanto
-  o banco não confirma, a forma aparece como <strong>Aguardando</strong>; ela passa para
-  <strong>Autorizado</strong> sozinha, sem recarregar a página. O débito acontece a partir
-  do vencimento, com pelo menos dois dias de aviso ao banco.</li>
-<li><strong>Cartão de crédito:</strong> informe o nome, o número, a validade e o código de
-  segurança. O terranode não guarda o número nem o código; eles vão direto ao
-  serviço de pagamento. Se o cartão for recusado, a janela diz o motivo e
-  apaga o número e o código.</li>
-</ul>
-<p>Sem forma de pagamento automático, as faturas ficam em aberto para pagar por
-Pix.</p>
-<h3 id="dados-de-cobranca">Dados de cobrança<a class="headerlink" href="#dados-de-cobranca" title="Permanent link">&para;</a></h3>
-<p>Nome ou razão social, CPF ou CNPJ, e-mail para notas fiscais e endereço. As
-faturas e as notas fiscais saem em nome desses dados. Use <strong>Editar</strong> para
-alterá-los. Ao digitar o CEP, o logradouro, o bairro, a cidade e a UF são
-preenchidos sozinhos; confira e complete o número.</p>
-<h3 id="uso">Uso<a class="headerlink" href="#uso" title="Permanent link">&para;</a></h3>
-<p>O painel <strong>Uso</strong> é o mesmo da aba <strong>Geral</strong>; veja
+<p>A aba tem o cartão do plano e o cartão <strong>Pagamento e cobrança</strong>. No teste
+grátis, com o plano expirado ou no Legado, os planos aparecem lado a lado num
+cartão <strong>Planos</strong>. O uso da organização fica na aba <strong>Geral</strong>; veja
 <a href="../configuracoes/#acompanhar-o-uso">Dados da organização</a>.</p>
-<h2 id="mudar-de-plano">Mudar de plano<a class="headerlink" href="#mudar-de-plano" title="Permanent link">&para;</a></h2>
-<p>Escolha <strong>Alterar plano</strong>. A janela mostra os planos lado a lado, com o preço,
-os limites, os complementos e os recursos de cada um. Use <strong>Mensal</strong> e
-<strong>Anual</strong> para ver os preços de cada ciclo. O plano atual aparece marcado.</p>
-<p>Escolha <strong>Mudar para o</strong> plano que quiser. O que acontece depende de a mudança
-aumentar ou reduzir o plano.</p>
-<h3 id="upgrade">Upgrade<a class="headerlink" href="#upgrade" title="Permanent link">&para;</a></h3>
-<p>Um upgrade vale assim que é pago. A janela mostra o que passa a ser liberado,
-quanto custa e como será pago:</p>
+<h3 id="configurar-a-assinatura">Configurar a assinatura<a class="headerlink" href="#configurar-a-assinatura" title="Permanent link">&para;</a></h3>
+<p>Até a primeira fatura ser paga, a aba mostra à esquerda os passos para
+configurar a assinatura, com o progresso:</p>
+<ul>
+<li><strong>Plano:</strong> o plano escolhido, ou até quando vai o teste grátis.</li>
+<li><strong>Forma de pagamento:</strong> opcional. Sem ela, as faturas ficam em aberto para
+  pagar por Pix.</li>
+<li><strong>Dados de cobrança:</strong> necessários para emitir a nota fiscal.</li>
+</ul>
+<p>Clique em um passo para ir ao plano ou abrir a janela <strong>Pagamento e
+cobrança</strong>. Os passos somem quando a primeira fatura é paga. Em telas
+estreitas, aparecem acima dos cartões.</p>
+<h3 id="o-plano-atual">O plano atual<a class="headerlink" href="#o-plano-atual" title="Permanent link">&para;</a></h3>
+<p>O topo do cartão do plano mostra a situação:</p>
+<ul>
+<li><strong>Teste grátis:</strong> quantos dias faltam e até quando vai o teste. Ao assinar,
+  o valor do plano é cobrado na hora, e o plano começa quando o pagamento
+  confirmar.</li>
+<li><strong>Ativo:</strong> o nome do plano e a próxima cobrança: a data, o valor e a forma
+  de pagamento que vai pagá-la. Abaixo, o valor por ciclo, separado em plano
+  e complementos quando há complementos, e os botões <strong>Alterar complementos</strong>
+  e <strong>Mudar de plano</strong>.</li>
+<li><strong>Expirado:</strong> a assinatura terminou, na data que o cartão mostra, junto
+  com o prazo para exportar os projetos. Escolha um plano para voltar a usar
+  todos os recursos; veja <a href="#quando-a-assinatura-termina">Quando a assinatura termina</a>.</li>
+<li><strong>Legado:</strong> plano sem cobrança. Escolha um dos planos quando quiser.</li>
+</ul>
+<h3 id="pagamento-e-cobranca">Pagamento e cobrança<a class="headerlink" href="#pagamento-e-cobranca" title="Permanent link">&para;</a></h3>
+<p>O cartão mostra a forma de pagamento e os dados de cobrança. <strong>Adicionar</strong> ou
+<strong>Editar</strong>, ou um clique no cartão, abre a janela <strong>Pagamento e cobrança</strong>,
+onde você escolhe a forma de pagamento e preenche os dados de cobrança. Nada
+é cobrado ao salvar. A janela abre em Pix, ou no cartão, se já houver um ativo.</p>
+<ul>
+<li><strong>Pix (fatura em aberto):</strong> as faturas ficam em aberto para pagar por Pix.
+  Ao pagar uma fatura, você escolhe entre <strong>Pagamento único</strong>, que paga só
+  essa fatura, e <strong>Pix Automático</strong>, que paga essa e autoriza no app do banco
+  os próximos débitos do plano. Com o Pix Automático autorizado, as faturas
+  são pagas no vencimento.</li>
+<li><strong>Cartão de crédito (cobrança automática):</strong> informe o nome, o número, a
+  validade e o código de segurança. O terranode não guarda o número nem o
+  código; eles vão direto ao serviço de pagamento. Se o cartão for recusado,
+  a janela diz o motivo e apaga o número e o código. Com um cartão ativo, o
+  Pix não fica disponível; para pagar por Pix, fale com o suporte.</li>
+</ul>
+<p>Os <strong>dados de cobrança</strong> são nome ou razão social, CPF ou CNPJ, e-mail para
+notas fiscais, telefone e endereço. As faturas e as notas fiscais saem em nome
+desses dados. Ao digitar o CEP, o logradouro, o bairro, a cidade e a UF são
+preenchidos sozinhos; confira e complete o número. Para salvar um cartão ou
+assinar um plano, os dados de cobrança precisam estar completos.</p>
+<h3 id="os-limites-do-plano">Os limites do plano<a class="headerlink" href="#os-limites-do-plano" title="Permanent link">&para;</a></h3>
+<p>Com um plano ativo, o cartão do plano mostra um quadro para cada limite:
+<strong>Armazenamento</strong>, <strong>Créditos de IA por mês</strong> e <strong>Assentos de campo</strong>. Cada
+quadro tem o total, uma barra que separa o que vem do plano do que vem dos
+complementos, por exemplo "5 GB do plano" e "20 GB em complementos · 2 × 10
+GB", quanto está em uso e quanto os complementos daquele limite custam por
+ciclo. Um limite sem teto aparece como <strong>Ilimitado</strong>.</p>
+<h2 id="escolher-ou-mudar-de-plano">Escolher ou mudar de plano<a class="headerlink" href="#escolher-ou-mudar-de-plano" title="Permanent link">&para;</a></h2>
+<p>Os planos aparecem lado a lado, com o preço, os assentos,
+o espaço em disco, os créditos de IA, as integrações, os demais limites e os
+recursos. Quando um plano tem tudo o do anterior,
+o cartão começa com "Tudo do plano Essencial, mais:" (o nome do anterior) e
+lista só o que muda. Use <strong>Mensal</strong> e <strong>Anual</strong> para ver os preços de cada
+ciclo; no anual, o preço aparece por mês e, abaixo, o total cobrado por ano.
+O plano atual aparece marcado como <strong>Seu plano</strong>.</p>
+<h3 id="assinar">Assinar<a class="headerlink" href="#assinar" title="Permanent link">&para;</a></h3>
+<p>No teste grátis, com o plano expirado ou no Legado, escolha <strong>Assinar</strong> no
+plano que quiser. A janela <strong>Assinar</strong> mostra o valor cobrado agora, pede a
+forma de pagamento e os dados de cobrança e, com <strong>Assinar e pagar</strong>, cobra o
+cartão ou mostra o QR code do Pix. O plano começa quando o pagamento
+confirmar.</p>
+<h3 id="mudar-de-plano">Mudar de plano<a class="headerlink" href="#mudar-de-plano" title="Permanent link">&para;</a></h3>
+<p>Com um plano pago, <strong>Mudar de plano</strong> abre uma janela em dois passos:</p>
+<ol>
+<li><strong>Escolher o plano:</strong> os planos lado a lado, com <strong>Mensal</strong> e <strong>Anual</strong>.
+   Clique no plano que quiser; o rodapé mostra o plano, o preço e quanto os
+   complementos atuais somam. O seu plano no ciclo atual não pode ser
+   escolhido; no outro ciclo, sim. <strong>Continuar</strong> vai ao passo seguinte.</li>
+<li><strong>Confirmar:</strong> o título diz para qual plano vai a mudança, por exemplo
+   <strong>Mudar para Profissional?</strong>, e o que muda nos limites. Abaixo ficam os
+   complementos, o resumo com o valor do plano, dos complementos, o total
+   por ciclo e quanto é cobrado agora, e a forma de pagamento, com
+   <strong>Alterar</strong> para trocá-la.</li>
+</ol>
+<p><strong>Cancelar</strong> fecha a janela sem mudar nada.</p>
+<h4 id="upgrade">Upgrade<a class="headerlink" href="#upgrade" title="Permanent link">&para;</a></h4>
+<p>Um upgrade vale assim que é pago:</p>
 <ul>
 <li><strong>Cartão:</strong> a diferença proporcional é cobrada na hora. O botão diz o valor,
   por exemplo <strong>Mudar e pagar R$ 190,00</strong>. O plano muda quando o cartão
   confirmar.</li>
 <li><strong>Pix Automático:</strong> o plano muda na hora, e a diferença proporcional entra
-  na próxima fatura, debitada no vencimento. Quando a mudança troca o ciclo,
-  quando o valor máximo autorizado não cobre a próxima fatura ou quando ela
-  já foi paga, a diferença é paga na hora por Pix.</li>
-<li><strong>Sem forma de pagamento:</strong> confirmar abre o Pix da diferença. O plano muda
-  quando o pagamento confirmar.</li>
+  na próxima fatura, debitada no vencimento. Quando a mudança troca o ciclo
+  ou quando a próxima fatura já foi paga, a diferença é paga na hora por Pix.</li>
+<li><strong>Sem forma de pagamento:</strong> confirmar abre a janela <strong>Pagamento e
+  cobrança</strong> com o Pix da diferença. O plano muda quando o pagamento
+  confirmar.</li>
 </ul>
-<p>Enquanto a mudança espera o pagamento, a aba <strong>Assinatura</strong> mostra um aviso
-com <strong>Pagar com Pix</strong> e <strong>Cancelar mudança</strong>.</p>
-<h3 id="downgrade">Downgrade<a class="headerlink" href="#downgrade" title="Permanent link">&para;</a></h3>
-<p>Um downgrade vale no fim do período já pago. A janela lista, item por item, o
-que muda nessa data: recursos desligados, limites reduzidos e limites que o
-uso atual ainda cabe. Confirme com <strong>Agendar mudança</strong>. Até a data, a aba
-<strong>Assinatura</strong> mostra a mudança agendada com <strong>Manter plano atual</strong>, que a
-cancela.</p>
-<p>Se o uso atual passa de algum limite do plano escolhido, por exemplo mais
-coletores ativos do que assentos de campo, a janela diz qual limite e não
+<p>Quando a mudança passa, a janela mostra o resultado: <strong>Plano alterado para</strong>
+o novo plano, com o plano, o total por ciclo e quanto foi cobrado; ou
+<strong>Pagamento em processamento</strong>, enquanto o cartão não confirma. <strong>Concluir</strong>
+fecha a janela. Enquanto a mudança espera o pagamento, o cartão do plano
+mostra um aviso com <strong>Pagar com Pix</strong> e <strong>Cancelar mudança</strong>.</p>
+<h4 id="downgrade">Downgrade<a class="headerlink" href="#downgrade" title="Permanent link">&para;</a></h4>
+<p>Um downgrade vale no fim do período já pago. A confirmação lista, item por
+item, o que muda nessa data: recursos desligados, limites reduzidos e limites
+que o uso atual ainda cabe. Confirme com <strong>Agendar mudança</strong>; a janela diz
+<strong>Mudança para</strong> o plano <strong>agendada</strong> e a data. Até a data, o cartão do plano
+mostra a mudança agendada com <strong>Manter plano atual</strong>, que a cancela.</p>
+<p>Se o uso atual passa de algum limite do plano escolhido que nenhum
+complemento cobre, por exemplo mais coletores ativos do que assentos de campo
+num plano sem <strong>Usuário adicional</strong>, a confirmação diz qual limite e não
 deixa confirmar. Reduza o uso antes; para assentos, use
-<a href="../membros/">Membros</a>.</p>
+<a href="../membros/">Membros</a>. Quando um complemento cobre o limite, a confirmação
+já começa com a quantidade necessária; veja
+<a href="#o-minimo-pelo-uso">O mínimo pelo uso</a>.</p>
+<h2 id="complementos">Complementos<a class="headerlink" href="#complementos" title="Permanent link">&para;</a></h2>
+<p>Os complementos aumentam um limite do plano sem trocar de plano. O
+<strong>Usuário adicional</strong> soma assentos de campo, o <strong>Armazenamento adicional</strong>
+soma espaço em disco e os <strong>Créditos de IA adicionais</strong> somam créditos por
+mês. Cada plano tem os próprios preços de complemento, e nem todo plano
+oferece todos. Os cartões dos planos não listam os complementos: eles
+aparecem ao escolher um plano ou ao alterar os complementos.</p>
+<h3 id="alterar-complementos">Alterar complementos<a class="headerlink" href="#alterar-complementos" title="Permanent link">&para;</a></h3>
+<p>Com um plano pago e ativo, os quadros de limites do cartão do plano mostram
+o que vem dos complementos e quanto custam. O botão <strong>Alterar complementos</strong>
+abre a mesma janela de <strong>Mudar de plano</strong>, direto no passo de confirmação,
+no plano e no ciclo atuais. Cada complemento que o plano oferece tem um
+contador, o preço e a conta do limite, por exemplo "Armazenamento: 5 GB do
+plano + 20 GB = 25 GB". Um complemento alterado fica destacado, com a
+diferença, como <strong>+1</strong>. A cada mudança num contador, a janela calcula de novo
+o valor; enquanto as quantidades forem as contratadas, o resumo mostra o
+valor atual e não há o que confirmar.</p>
+<p>Mais complementos valem assim que são pagos, como um upgrade: a diferença
+proporcional até o fim do período é cobrada, e o botão diz o valor, por
+exemplo <strong>Alterar e pagar R$ 120,00</strong>. Quando a mudança passa, a janela diz
+<strong>Complementos alterados</strong>, com o novo total e o valor cobrado, e
+<strong>Concluir</strong> a fecha.</p>
+<p>Menos complementos valem no fim do período já pago, como um downgrade.
+Confirme com <strong>Agendar mudança</strong>; a janela diz <strong>Mudança nos complementos
+agendada</strong> e a data. Até a data, o cartão do plano diz que os
+complementos mudam e quais ficam, com <strong>Manter plano atual</strong>, que cancela a
+mudança.</p>
+<h3 id="complementos-com-o-plano">Complementos com o plano<a class="headerlink" href="#complementos-com-o-plano" title="Permanent link">&para;</a></h3>
+<p>Ao <strong>Mudar de plano</strong> ou <strong>Assinar</strong> um plano, o passo de confirmação e a
+janela <strong>Assinar</strong> mostram os contadores dos complementos que esse plano oferece,
+começando nas quantidades contratadas e com o preço do novo plano. Plano,
+ciclo e complementos são confirmados juntos, numa só mudança, e a fatura
+nomeia o plano com os complementos, por exemplo "Diferença proporcional:
+Profissional + Usuário adicional × 2 até 15/01/2027". Um complemento
+contratado que o novo plano não oferece aparece como removido.</p>
+<h3 id="o-minimo-pelo-uso">O mínimo pelo uso<a class="headerlink" href="#o-minimo-pelo-uso" title="Permanent link">&para;</a></h3>
+<p>Os contadores de usuários e de armazenamento não descem abaixo do que o uso
+atual precisa no plano escolhido. Para usuários, contam os coletores ativos
+e os convites pendentes para coletor. Para armazenamento, conta o espaço em
+uso, arredondado para cima em GB. Por exemplo, com 7 coletores e um plano de
+5 assentos de campo, o contador de <strong>Usuário adicional</strong> começa em 2, com a
+nota "Necessário para a equipe atual". Assim, um downgrade que o uso
+bloquearia passa com os complementos que faltam. Os créditos de IA não têm
+mínimo.</p>
+<h3 id="comprar-na-pagina-do-recurso">Comprar na página do recurso<a class="headerlink" href="#comprar-na-pagina-do-recurso" title="Permanent link">&para;</a></h3>
+<p>Um complemento também pode ser comprado na página que usa o recurso, sem
+abrir esta aba. Hoje isso vale para o armazenamento, no painel
+<strong>Armazenamento</strong> de <a href="../../catalogos/#comprar-armazenamento">Catálogos</a>,
+e para os assentos de campo, em <a href="../membros/#assentos-de-campo">Membros</a>.
+A janela <strong>Comprar armazenamento</strong> oferece quantidades fixas do complemento
+de menor incremento que o plano oferece, com o preço no ciclo da assinatura,
+e mostra o limite e o total antes e depois e quanto é cobrado hoje. A compra
+é uma mudança de complementos como as desta aba: mantém o plano, o ciclo e os
+outros complementos, vale assim que é paga e é paga na própria janela, pelo
+cartão ou por Pix.</p>
+<p>Um envio recusado por falta de espaço também abre essa janela, em qualquer
+página do web app. Se o uso de outro limite, como os assentos de campo,
+passa do que o plano permite, a janela lista esse limite e não deixa pagar,
+como a confirmação desta aba. Para quantidades maiores ou outro plano, a
+janela leva a <strong>Mudar de plano</strong>.</p>
+<p>Editores veem o uso e de onde vem o limite, mas não compram: a página diz
+<strong>Peça ao responsável pela conta</strong>. Quando a assinatura terminou,
+nenhuma página oferece compra.</p>
+<h3 id="uma-mudanca-ja-pendente">Uma mudança já pendente<a class="headerlink" href="#uma-mudanca-ja-pendente" title="Permanent link">&para;</a></h3>
+<p>Uma nova mudança de plano ou de complementos, inclusive uma compra feita
+na página do recurso, substitui a que estava pendente, e a confirmação avisa
+antes. Uma fatura de mudança em aberto é
+substituída pela nova. Uma mudança agendada é substituída, quando a nova
+também vale no fim do período, ou cancelada, quando a nova vale agora ou
+assim que o pagamento confirmar.</p>
+<p>Quando a equipe do terranode agendou uma mudança, os botões <strong>Mudar de
+plano</strong> e <strong>Alterar complementos</strong> ficam bloqueados até a data. Para mudar algo antes,
+fale com o suporte.</p>
 <h2 id="faturas">Faturas<a class="headerlink" href="#faturas" title="Permanent link">&para;</a></h2>
 <p>A aba <strong>Faturas</strong> mostra para qual e-mail vão as notas fiscais, a próxima
 fatura e a lista de faturas por ano, da mais nova para a mais antiga. Cada
 linha tem o número, o período, o plano, o valor e a situação: <strong>Em aberto</strong>,
 <strong>Vencida</strong>, <strong>Paga</strong> ou <strong>Anulada</strong>. Uma fatura de mudança de plano diz
 "troca de plano".</p>
-<p>Uma fatura com documento oferece o <strong>PDF</strong>. A <strong>NF-e</strong> aparece quando a nota
-fiscal é emitida.</p>
+<p>Abaixo do número da fatura aparece o <strong>Nº no Asaas</strong>, o número da mesma
+cobrança no nosso serviço de pagamento, quando ela já tem um. O recibo mostra os
+dois. Ao falar com o suporte sobre uma fatura, informe os dois números.</p>
+<p>Uma fatura paga oferece o <strong>Recibo</strong> em PDF, alguns instantes depois da
+confirmação do pagamento. A <strong>NF-e</strong> aparece quando a nota fiscal é emitida.</p>
 <h3 id="fatura-vencida">Fatura vencida<a class="headerlink" href="#fatura-vencida" title="Permanent link">&para;</a></h3>
 <p>Uma fatura vencida aparece em destaque, com o motivo da falha, quando houver,
 e até quando pode ser paga. <strong>Pagar agora</strong> cobra o cartão, se for a forma
-padrão, ou abre o Pix. <strong>Alterar forma de pagamento</strong> abre a janela de forma
-de pagamento.</p>
+padrão, ou abre o Pix. <strong>Alterar forma de pagamento</strong> abre a janela <strong>Pagamento e
+cobrança</strong>.</p>
+<p>O destaque também diz que, se a fatura não for paga até essa data, só os
+Gestores continuam com acesso, para assinar de novo e exportar os dados.</p>
 <p>Quando um débito do Pix Automático está agendado para depois do vencimento, a
 aba mostra <strong>Débito agendado para</strong> a data, no lugar do destaque.</p>
 <h3 id="pagar-por-pix">Pagar por Pix<a class="headerlink" href="#pagar-por-pix" title="Permanent link">&para;</a></h3>
-<p>A janela do Pix mostra o QR code, o código copia e cola, com <strong>Copiar</strong>, e até
-quando o código vale. Fechar e abrir de novo com <strong>Ver Pix</strong> mostra o mesmo
+<p>Escolha <strong>Pagamento único</strong> ou <strong>Pix Automático</strong> e <strong>Gerar QR code</strong>. A
+janela mostra o QR code, o código copia e cola, com <strong>Copiar código Pix</strong>, o
+valor e até quando o código vale. Fechar e abrir de novo com <strong>Ver Pix</strong> mostra o mesmo
 código enquanto ele vale. Quando o banco confirma, a janela diz que a fatura
-foi paga e fecha sozinha. Se o código expirar, use <strong>Gerar novo código</strong>.</p>
+foi paga e fecha sozinha. Se o código expirar, use <strong>Gerar novo QR code</strong>.</p>
 <p>Uma renovação só pode ser paga a partir do vencimento. Enquanto um pagamento
 está em andamento, a fatura não oferece outro.</p>
+<h2 id="quando-a-assinatura-termina">Quando a assinatura termina<a class="headerlink" href="#quando-a-assinatura-termina" title="Permanent link">&para;</a></h2>
+<p>A assinatura termina de dois jeitos: quando o teste grátis acaba sem um plano
+escolhido, ou quando uma fatura de renovação não é paga até a data de
+carência. A carência é de 7 dias depois do vencimento. Até essa data, a
+equipe usa o terranode normalmente, e os e-mails de fatura vencida e de prazo
+terminando avisam antes. Nos três últimos dias do teste grátis sem um plano
+escolhido, uma faixa no topo de todas as telas mostra quantos dias faltam, para
+toda a equipe; os Gestores veem nela o botão <strong>Escolher plano</strong>. Um pagamento em andamento na data de carência, como
+um débito do Pix Automático, segura o fim da assinatura até o banco
+responder; se ele confirmar, nada termina.</p>
+<p>Quando a assinatura termina, a fatura de renovação em aberto é anulada, e os
+Gestores recebem um e-mail com as datas abaixo. Os dados da organização são
+mantidos: projetos, formulários, respostas, catálogos e membros continuam
+lá.</p>
+<h3 id="quem-continua-com-acesso">Quem continua com acesso<a class="headerlink" href="#quem-continua-com-acesso" title="Permanent link">&para;</a></h3>
+<p>Só os <strong>Gestores</strong> entram na organização. Eles podem:</p>
+<ul>
+<li>ver tudo: projetos, mapas, respostas, catálogos e membros;</li>
+<li>escolher um plano e pagar faturas em <strong>Assinatura</strong> e <strong>Faturas</strong>;</li>
+<li>exportar os projetos, por <strong>120 dias</strong> a partir do fim da assinatura;</li>
+<li>reduzir o uso para caber num plano menor: desativar membros, revogar
+  convites, arquivar projetos, pausar ou excluir webhooks, excluir
+  integrações e agendamentos, e revogar chaves de API e dispositivos.</li>
+</ul>
+<p>Todo o resto fica bloqueado, inclusive criar ou editar projetos e
+formulários, convidar membros e gerar relatórios. Editores, membros de campo
+e chaves de API não entram. Sincronizações agendadas, relatórios agendados e
+webhooks param; os webhooks ficam pausados e voltam só quando um Gestor os
+retoma.</p>
+<h3 id="o-que-ainda-chega-do-campo">O que ainda chega do campo<a class="headerlink" href="#o-que-ainda-chega-do-campo" title="Permanent link">&para;</a></h3>
+<p>Por <strong>30 dias</strong> a partir do fim da assinatura, os dispositivos de campo ainda
+enviam o que coletaram: respostas, fotos e trajetos. Nada novo é baixado para
+eles. Depois desse prazo, o que ficou no aparelho só é enviado se a
+organização assinar de novo.</p>
+<h3 id="exportar-antes-do-prazo">Exportar antes do prazo<a class="headerlink" href="#exportar-antes-do-prazo" title="Permanent link">&para;</a></h3>
+<p>A exportação dos projetos fica aberta para os Gestores por 120 dias a partir
+do fim da assinatura, sem o corte de linhas e trajetos que um plano
+aplicaria. Enquanto ela está aberta, a faixa no topo das telas mostra quantos
+dias faltam para o prazo. Duas semanas antes dele, os Gestores recebem um
+e-mail lembrando a data. Depois dela, a exportação fecha, inclusive o download de
+uma exportação já pronta.</p>
+<h3 id="assinar-de-novo">Assinar de novo<a class="headerlink" href="#assinar-de-novo" title="Permanent link">&para;</a></h3>
+<p>Escolha um plano em <strong>Assinatura</strong>, como no teste grátis. Sem cobrança, o
+plano começa na hora; com cobrança, começa quando o pagamento confirmar, e
+até lá a organização continua com acesso só dos Gestores. Quando o plano
+começa, toda a equipe volta a entrar. Se o uso passa de algum limite do plano
+escolhido, reduza o uso antes, como descrito acima, ou escolha um plano
+maior.</p>
   </div>
 </article>
                                 <div id="bottom-navigation" class="mx-auto flex h-16 w-full max-w-2xl items-center justify-between gap-2 px-4 md:px-0">
@@ -1462,36 +1641,64 @@ está em andamento, a fatura não oferece outro.</p>
         </a>
         
         
+        <a href="#configurar-a-assinatura" data-active="false" data-depth="3">
+            Configurar a assinatura
+        </a>
+        
         <a href="#o-plano-atual" data-active="false" data-depth="3">
             O plano atual
         </a>
         
-        <a href="#formas-de-pagamento" data-active="false" data-depth="3">
-            Formas de pagamento
+        <a href="#pagamento-e-cobranca" data-active="false" data-depth="3">
+            Pagamento e cobrança
         </a>
         
-        <a href="#dados-de-cobranca" data-active="false" data-depth="3">
-            Dados de cobrança
-        </a>
-        
-        <a href="#uso" data-active="false" data-depth="3">
-            Uso
+        <a href="#os-limites-do-plano" data-active="false" data-depth="3">
+            Os limites do plano
         </a>
         
         
 
         
-        <a href="#mudar-de-plano" data-active="false" data-depth="2">
+        <a href="#escolher-ou-mudar-de-plano" data-active="false" data-depth="2">
+            Escolher ou mudar de plano
+        </a>
+        
+        
+        <a href="#assinar" data-active="false" data-depth="3">
+            Assinar
+        </a>
+        
+        <a href="#mudar-de-plano" data-active="false" data-depth="3">
             Mudar de plano
         </a>
         
         
-        <a href="#upgrade" data-active="false" data-depth="3">
-            Upgrade
+
+        
+        <a href="#complementos" data-active="false" data-depth="2">
+            Complementos
         </a>
         
-        <a href="#downgrade" data-active="false" data-depth="3">
-            Downgrade
+        
+        <a href="#alterar-complementos" data-active="false" data-depth="3">
+            Alterar complementos
+        </a>
+        
+        <a href="#complementos-com-o-plano" data-active="false" data-depth="3">
+            Complementos com o plano
+        </a>
+        
+        <a href="#o-minimo-pelo-uso" data-active="false" data-depth="3">
+            O mínimo pelo uso
+        </a>
+        
+        <a href="#comprar-na-pagina-do-recurso" data-active="false" data-depth="3">
+            Comprar na página do recurso
+        </a>
+        
+        <a href="#uma-mudanca-ja-pendente" data-active="false" data-depth="3">
+            Uma mudança já pendente
         </a>
         
         
@@ -1508,6 +1715,30 @@ está em andamento, a fatura não oferece outro.</p>
         
         <a href="#pagar-por-pix" data-active="false" data-depth="3">
             Pagar por Pix
+        </a>
+        
+        
+
+        
+        <a href="#quando-a-assinatura-termina" data-active="false" data-depth="2">
+            Quando a assinatura termina
+        </a>
+        
+        
+        <a href="#quem-continua-com-acesso" data-active="false" data-depth="3">
+            Quem continua com acesso
+        </a>
+        
+        <a href="#o-que-ainda-chega-do-campo" data-active="false" data-depth="3">
+            O que ainda chega do campo
+        </a>
+        
+        <a href="#exportar-antes-do-prazo" data-active="false" data-depth="3">
+            Exportar antes do prazo
+        </a>
+        
+        <a href="#assinar-de-novo" data-active="false" data-depth="3">
+            Assinar de novo
         </a>
         
         
